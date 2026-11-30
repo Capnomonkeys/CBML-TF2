@@ -55,6 +55,7 @@
            <head>
                <title>Table of Contents for the Team Fortress Reading View</title>
                <link rel="stylesheet" type="text/css" href="tf2style.css"/> 
+               <link rel="icon" type="image/png" href="../materials/tflogoblue.png"/>
            </head>
            <body>
                <h1>Table of Contents</h1>
@@ -92,6 +93,7 @@
                         <head><title><xsl:apply-templates 
                                     select="descendant::titleStmt/title" mode="titleLine"/></title>
                             <link rel="stylesheet" type="text/css" href="tf2style.css"/> 
+                            <link rel="icon" type="image/png" href="../materials/tflogoblue.png"/>
                         </head>
                         <body>
                             
