@@ -39,7 +39,7 @@
          <div type="page" n="1">
             <note type="pageDesc"> The Administrator sits in a massive room of screens, giving
                orders to RED and BLU team over a large intercom. </note>
-            <cbml:panel n="1" characters="#ad">
+            <cbml:panel n="1" characters="Administrator">
                <cbml:caption type="heading"> One week ago... </cbml:caption>
                <cbml:balloon type="sound">CLICK</cbml:balloon>
                <note type="panelDesc">The Administrator clicks a lighter on, and lights a
@@ -470,7 +470,7 @@
             <note type="panelDesc"> Saxton Hale speaks into the phone with a confident look on his
                face. </note>
             <cbml:panel n="5" characters="Hale">
-               <cbml:balloon type="speech"> Excellent! My offer still stands! What can I do for you,
+               <cbml:balloon type="speech" who="Hale"> Excellent! My offer still stands! What can I do for you,
                   Miss Pauling? </cbml:balloon>
                <cbml:balloon type="speech" who="Pauling" xml:id="p9-b7" next = "p9-b8"> We need to resolve a, uh... </cbml:balloon>
                <cbml:balloon type="speech" who="Pauling" xml:id="p9-b8" next = "p9-b9"> <emph rend="b">Personnel problem.</emph> </cbml:balloon>
@@ -497,7 +497,7 @@
             <cbml:panel n="2" characters="Bidwell Hale">
                <cbml:balloon type="speech" who="Bidwell">
                   <emph rend="b">Sir,</emph> those were the weapons you asked us to send up so you
-                  could <emph rend="b"> destroy</emph>them before the senate investigation. </cbml:balloon>
+                  could <emph rend="b"> destroy</emph> them before the senate investigation. </cbml:balloon>
                <cbml:balloon type="speech" who="Hale"> I have no idea what you're-- Ooo, right. That
                   poor monkey. </cbml:balloon>
                <cbml:balloon type="speech" who="Hale"> Well, nevermind that. Helping Helen out's

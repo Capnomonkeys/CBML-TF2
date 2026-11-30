@@ -21,7 +21,7 @@
     </teiHeader>
     <text>
         <body>
-            <div type="panelGrp">
+            <div type="page" n="1">
                 <cbml:panel n="1" >
                     <cbml:caption type="heading">
                         <emph rendition="b large">THE INSULT</emph> that made a "Jarate Master" out of sniper
@@ -46,7 +46,7 @@
                 </cbml:panel>
                 
                 <cbml:panel n="3" characters="Scout Sniper Spy">
-                    <cbml:balloon type="speech" who="py">
+                    <cbml:balloon type="speech" who="Spy">
                         <l><emph rendition="b">HAW HAW!</emph></l>
                         What are you going to do - run five miles away and <emph rendition="b">shoot</emph> me?
                     </cbml:balloon>
@@ -57,6 +57,7 @@
                     <cbml:balloon type="thought" who="Sniper" xml:id="p1-b2">
                         How did he <emph rendition="b">know?</emph>
                     </cbml:balloon>
+                    <note type="panelDesc">Placeholder</note>
                 </cbml:panel>
                 
                 <cbml:panel n="4" characters="Scout Sniper">
@@ -66,6 +67,7 @@
                     <cbml:balloon type="speech" who="Scout">
                         Whatever. Let's go get tacos.
                     </cbml:balloon>
+                    <note type="panelDesc">Placeholder</note>
                 </cbml:panel>
                 
                 <cbml:panel n="5" characters="Sniper">
@@ -141,7 +143,10 @@
                     <cbml:balloon type="speech" who="Scout">
                         I didn't think you had it "in" you, Sniper!
                     </cbml:balloon>
-                    <cbml:balloon type="speech" who="Demoman Soldier">
+                    <cbml:balloon type="speech" who="Demoman">
+                        HA HA HA HA
+                    </cbml:balloon>
+                    <cbml:balloon type="speech" who="Soldier">
                         HA HA HA HA
                     </cbml:balloon>
                     <cbml:balloon type="speech" who="Demoman">

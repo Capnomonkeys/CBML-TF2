@@ -20,11 +20,43 @@ section[class="page"]{
     margin: auto;
     background: rgba(255, 218, 185, 0.9);
     box-shadow: 10px 10px 5px grey;
+    padding-bottom: 10px;
 }
 
 div[class="balloon speech"]{
     font-size: 25px;
     color: #000000;
+}
+
+div[class="balloon sound"]{
+    font-size: 25px;
+    color: #000000;
+}
+
+h1{
+    text-align: center;
+    font-size: 50px;
+    background: white;
+    width: 30%;
+    margin: auto;
+}
+
+p[class="pageDesc"]{
+    text-align: center;
+    color: black;
+}
+
+p[class="panelDesc"]{
+    color: grey;
+}
+
+p[class="floatingText"]{
+    color: black;
+    font-size: 25px;
+}
+
+p[style*="red"]{
+    color: red;
 }
 
 .balloon[speaker="administrator"]{

@@ -50,7 +50,7 @@
        -->
        <xsl:result-document method="xhtml" html-version="5" 
            omit-xml-declaration="yes" include-content-type="no"
-           indent="yes" href="docs/toc.html">
+           indent="yes" href="toc.html">
        <html>
            <head>
                <title>Table of Contents for the Team Fortress Reading View</title>
@@ -87,7 +87,7 @@
                     substring-before(., '.xml')"/>
                 <xsl:result-document method="xhtml" html-version="5" 
                     omit-xml-declaration="yes" include-content-type="no"
-                    indent="yes" href="docs/{$filename}.html">
+                    indent="yes" href="{$filename}.html">
                     <html>
                         <head><title><xsl:apply-templates 
                                     select="descendant::titleStmt/title" mode="titleLine"/></title>
@@ -202,7 +202,14 @@
               </xsl:when>
              <!-- other types of balloons could get other xsl:when tests for processing -->
               <xsl:otherwise>
-                  <span class="tinyInfo"><xsl:value-of select="@type"/></span>
+                  <xsl:if test="@type='sound'">
+                      <span class="tinyInfo">
+                          Sound: 
+                      </span>
+                  </xsl:if>
+                  <!--the span below was messing up formatting for sounds, may need further editing-->
+                  
+                  <!--<span class="tinyInfo"><!-\-<xsl:value-of select="@type"/>-\-></span>-->
                   
                   <xsl:apply-templates/>
                   
@@ -212,9 +219,17 @@
     </xsl:template>
     
     <xsl:template match="note">
-        <p class="{@type}">
-            <xsl:apply-templates/>
-        </p>  
+        <xsl:if test="@type='pageDesc'">
+            <p class="{@type}">
+                Page Description: <xsl:apply-templates/>
+            </p>  
+        </xsl:if>
+        <xsl:if test="@type='panelDesc'">
+            <p class="{@type}">
+                Panel Description: <xsl:apply-templates/>
+            </p>  
+        </xsl:if>
+        
     </xsl:template>
     
     <xsl:template match="sound">
@@ -240,6 +255,13 @@
             
         </figure>
   
+    </xsl:template>
+    
+    <xsl:template match="floatingText">
+        <p class="floatingText" style="{@rend}">
+            Floating Text: 
+            <xsl:apply-templates/>
+        </p>
     </xsl:template>
 
 </xsl:stylesheet>
