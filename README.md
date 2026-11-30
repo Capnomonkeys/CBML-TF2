@@ -1,4 +1,4 @@
-# CMBLProjectDIGIT110
+# CBML-TF2
 
 XML Project for DIGIT 110
 Team Members: Lily Suppa-Duckworth, Nicholas Groemminger, Kaa Rivera
