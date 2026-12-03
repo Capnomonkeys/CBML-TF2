@@ -212,7 +212,12 @@
                   <!--the span below was messing up formatting for sounds, may need further editing-->
                   
                   <!--<span class="tinyInfo"><!-\-<xsl:value-of select="@type"/>-\-></span>-->
-                  
+                  <xsl:if test="@type='thought'">
+                      <span class="who" 
+                          title="{$si-match/desc}">
+                          <xsl:value-of select="@who"/><xsl:text> (thinking): </xsl:text>
+                      </span>
+                  </xsl:if>
                   <xsl:apply-templates/>
                   
               </xsl:otherwise>
@@ -238,6 +243,10 @@
         <span class="{name()}" style="color:red">
             <xsl:apply-templates/>
         </span>
+    </xsl:template>
+    
+    <xsl:template match="l">
+        <br><xsl:apply-templates/></br>
     </xsl:template>
 
     

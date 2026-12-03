@@ -26,11 +26,30 @@ section[class="page"]{
 div[class="balloon speech"]{
     font-size: 25px;
     color: #000000;
+    margin:auto;
+    width:75%;
+    border:2px solid black;
+    border-radius:5px;
+    margin-top: 10px;
+    margin-bottom: 10px;
 }
 
 div[class="balloon sound"]{
+    margin:auto;
+    color: black;
     font-size: 25px;
-    color: #000000;
+    background-color:#e5e5e5;
+    width:45%;
+    border: 2px solid black;
+    border-radius:0px;
+}
+
+div[class="balloon thought"]{
+    margin:auto;
+    font-size: 20px;
+    background-color:#e5e5e5;
+    width:45%;
+    border-radius:25px;
 }
 
 h1{
@@ -61,49 +80,61 @@ p[style*="red"]{
 
 .balloon[speaker="administrator"]{
     color: #800080;
+    border:2px solid #800080;
 }
 
 .balloon[speaker="pauling"]{
     color: #9932CC;
+    border:2px solid #9932CC;
 }
 
 .balloon[speaker="hale"]{
     color: #8B4513;
+    border:2px solid #8B4513;
 }
 
 .balloon[speaker="scout"]{
     color: #4682B4;
+    border:2px solid #4682B4;
 }
 
 .balloon[speaker="soldier"]{
     color: #000080;
+    border:2px solid #000080;
 }
 
 .balloon[speaker="pyro"]{
     color: #B22222;
+    border:2px solid #B22222;
 }
 
 .balloon[speaker="demoman"]{
     color: #696969;
+    border:2px solid #696969;
 }
 
 .balloon[speaker="heavy"]{
     color: #8B0000;
+    border:2px solid #8B0000;
 }
 
 .balloon[speaker="engineer"]{
     color: #DEB887;
+    border:2px solid #DEB887;
 }
 
 .balloon[speaker="medic"]{
     color: #FF4500;
+    border:2px solid #FF4500;
 }
 
 .balloon[speaker="sniper"]{
     color: #DAA520;
+    border:2px solid #DAA520;
 }
 
 .balloon[speaker="spy"]{
     color: #191970;
+    border:2px solid #191970;
 }
 
