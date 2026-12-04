@@ -1,9 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns:math="http://www.w3.org/2005/xpath-functions/math"
     xpath-default-namespace="http://www.tei-c.org/ns/1.0"
     xmlns:cbml="http://www.cbml.org/ns/1.0"
     xmlns="http://www.w3.org/1999/xhtml"
     version="3.0">
+    <!-- ebb: I added back the xs: for casting to strings, dates, etc. -->
     
     <xsl:output method="xhtml" html-version="5" omit-xml-declaration="yes" 
         include-content-type="no" indent="yes"/>
@@ -19,6 +22,7 @@
     
    <xsl:variable name="site-index" as="document-node()" select="doc('xml/cbml-si.xml')"/>
  
+    <xsl:variable name="webComic-urlString" as="xs:string" select="'https://www.teamfortress.com/war/'"/>
    <!-- ____WHAT THIS XSLT STYLESHEET DOES________ -->
     <!--ebb: This is designed to process a collection of XML files and:
         * Make separate reading view HTML files, one for each XML document
@@ -48,9 +52,7 @@
        
        ****************************************************************************
        -->
-       <xsl:result-document method="xhtml" html-version="5" 
-           omit-xml-declaration="yes" include-content-type="no"
-           indent="yes" href="toc.html">
+       <xsl:result-document href="docs/xslt/toc.html">
        <html>
            <head>
                <title>Table of Contents for the Team Fortress Reading View</title>
@@ -88,7 +90,7 @@
                     substring-before(., '.xml')"/>
                 <xsl:result-document method="xhtml" html-version="5" 
                     omit-xml-declaration="yes" include-content-type="no"
-                    indent="yes" href="{$filename}.html">
+                    indent="yes" href="docs/xslt/{$filename}.html">
                     <html>
                         <head><title><xsl:apply-templates 
                                     select="descendant::titleStmt/title" mode="titleLine"/></title>
