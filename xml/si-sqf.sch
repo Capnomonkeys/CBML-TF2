@@ -13,7 +13,7 @@
             <let name="badTokens"
                 value="$tokens[not(starts-with(., '#') and substring-after(., '#') = $tf2RefIds)]"/>
             
-            <assert test="empty($badTokens)" sqf:fix="pick-tf2-id">
+            <assert test="empty($badTokens)" sqf:fix="pick-tf2-id" role="info">
                 In <value-of select="current() ! name()"/>, these value(s) don't match an @xml:id in the cbml-si.xml:
                 <value-of select="string-join($badTokens, ', ')"/>.
                 Each value must be a # followed by a defined @xml:id.
