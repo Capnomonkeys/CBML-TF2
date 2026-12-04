@@ -88,9 +88,7 @@
                 <!--<xsl:sort select="base-uri()! tokenize(.,'/')[last()]"/>-->
                 <xsl:variable name="filename" select="current() ! base-uri() ! tokenize(., '/')[last()] ! 
                     substring-before(., '.xml')"/>
-                <xsl:result-document method="xhtml" html-version="5" 
-                    omit-xml-declaration="yes" include-content-type="no"
-                    indent="yes" href="docs/xslt/{$filename}.html">
+                <xsl:result-document href="docs/xslt/{$filename}.html">
                     <html>
                         <head><title><xsl:apply-templates 
                                     select="descendant::titleStmt/title" mode="titleLine"/></title>
@@ -144,6 +142,7 @@
             <section class="comicPage">
                 <!-- ebb: Adjust this for each comic: just testing for now! -->
                 <iframe src="https://www.teamfortress.com/war/administrator/" title="current-page"/>
+                <caption>Info about the page source</caption>
             </section>
             <section class="{@type}" id="page-{@n}">
                 <xsl:apply-templates/>
