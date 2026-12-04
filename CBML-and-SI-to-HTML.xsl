@@ -98,7 +98,7 @@
                             <link rel="icon" type="image/png" href="../materials/tflogoblue.png"/>
                         </head>
                         <body>
-                            
+
                             <div id="reading-view">  
                                 <xsl:apply-templates select="descendant::titleStmt/title"/>
                                 <xsl:apply-templates select="descendant::div"/>
@@ -139,10 +139,17 @@
     </xsl:template>
     
     <xsl:template match="div[@type='page']">
-        <section class="{@type}" id="page-{@n}">
-            <xsl:apply-templates/>
-
-        </section>
+        <!--ebb: PAGE BY PAGE PROCESSING -->
+        <div class="flex">
+            <section class="comicPage">
+                <!-- ebb: Adjust this for each comic: just testing for now! -->
+                <iframe src="https://www.teamfortress.com/war/administrator/" title="current-page"/>
+            </section>
+            <section class="{@type}" id="page-{@n}">
+                <xsl:apply-templates/>
+            </section>
+        </div>
+        
     </xsl:template>
     
     <xsl:template match="cbml:panel">
