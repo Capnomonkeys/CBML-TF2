@@ -5,7 +5,7 @@
     
     <pattern id="check-ids-and-refs">
         <let name="tf2RefIds"
-            value="doc('metaInfo/cbml-si.xml')//@xml:id => distinct-values()"/>
+            value="doc('cbml-si.xml')//@xml:id => distinct-values()"/>
         
         <rule context="@who | @characters | @ref">
             <let name="tokens" value="tokenize(normalize-space(.), '\s+')"/>
