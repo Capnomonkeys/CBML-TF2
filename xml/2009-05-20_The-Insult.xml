@@ -21,7 +21,7 @@
     </teiHeader>
     <text>
         <body>
-            <div type="page" n="1">
+            <div type="page" n="1" source="https://www.teamfortress.com/sniper_vs_spy/images/07_comic_large.jpg">
                 <cbml:panel n="1" >
                     <cbml:caption type="heading">
                         <emph rendition="b large">THE INSULT</emph> that made a "Jarate Master" out of sniper

@@ -141,12 +141,12 @@
     <xsl:template match="div[@type='page']">
         <!--ebb: PAGE BY PAGE PROCESSING -->
         <div class="flex">
-            <section class="comicPage">
-                <!-- ebb: Adjust this for each comic: just testing for now! -->
-                <iframe src="https://www.teamfortress.com/war/administrator/" title="current-page"/>
-            </section>
             <section class="{@type}" id="page-{@n}">
                 <xsl:apply-templates/>
+            </section>
+            <section class="pageVisual">
+                <!-- ebb: Adjust this for each comic: just testing for now! -->
+                <iframe src="{@source}" title="current-page"/>
             </section>
         </div>
         
