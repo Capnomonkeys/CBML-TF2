@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schemas/out/cbml.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schemas/out/cbml.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:cbml="http://www.cbml.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title/>
+                <author>Valve Corporation</author>
+                <author>Heather Campbell</author>
+            </titleStmt>
+            <publicationStmt>
+                <p>By Valve Corporation. Published July 2nd, 2010.</p>
+            </publicationStmt>
+            <sourceDesc> </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="page" n="1">
+                <note type="pageDesc"> </note>
+                <cbml:caption>Present day.</cbml:caption>
+                <cbml:panel characters="Engineer" n="1"> </cbml:panel>
+                <cbml:panel characters="Engineer" n="2">
+                    <cbml:balloon type="speech" who="">Mister Conagher?</cbml:balloon>
+                </cbml:panel>
+                <cbml:panel characters="Engineer" n="3">
+                    <cbml:balloon type="speech" who=""><emph rendition="b i">Mister Mann</emph> will
+                        seee you now.</cbml:balloon>
+                </cbml:panel>
+                <cbml:panel characters="Engineer " n="4">
+                    <cbml:balloon type="speech" who="Engineer">Yes, ma'am.</cbml:balloon>
+                    <cbml:balloon type="speech" who="Engineer">Say, uh... That ain't an original
+                            <emph rendition="b i">Kicasso</emph>, is it?</cbml:balloon>
+                </cbml:panel>
+            </div>
+            <div type="page" n="2">
+                <note type="pageDesc"> </note>
+                <cbml:panel characters="Engineer " n="1">
+                    <cbml:balloon type="speech" who="">What an <emph rendition="b i"
+                            >excellent</emph> eye you have, mister Conagher.</cbml:balloon>
+                    <cbml:balloon type="speech" who="">It is. From his <emph rendition="b i">"Hunted
+                            In The Jungle"</emph> Period, I believe.</cbml:balloon>
+                </cbml:panel>
+                <cbml:panel characters="Engineer " n="2">
+                    <cbml:balloon type="speech" who="Engineer">Why don't you go ahead and call me <emph rendition="b i">Dell</emph>, ma'am.</cbml:balloon>
+                    <cbml:balloon type="speech" who="Engineer">"Mister Conagher" was my <emph rendition="b i">grandfather's</emph> name.</cbml:balloon>
+                    <cbml:balloon type="speech" who="">Yes. I remember.</cbml:balloon>
+                </cbml:panel>
+            </div>
+            <div type="page" n="3">
+                <note type="pageDesc"> </note>
+                <cbml:panel characters="" n="1">
+                    <cbml:balloon type="speech" who="">How much do you know about his relationship with the Manns, Dell?</cbml:balloon>
+                </cbml:panel>
+                <cbml:panel characters="Engineer" n="2">
+                    <cbml:balloon type="speech" who="Engineer">First I've heard he had one, ma'am.</cbml:balloon>
+                    <cbml:balloon type="speech" who="Engineer">Radigan Conagher was not a chatty man.</cbml:balloon>
+                </cbml:panel>
+                <cbml:panel characters="Engineer " n="3">
+                    <cbml:balloon type="speech" who="">Sixty years ago, your grandfather solved a rather... sensitive problem for us.</cbml:balloon>
+                    <cbml:balloon type="speech" who="">well...</cbml:balloon>
+                    <cbml:balloon type="speech" who="">Maybe "solved" is too strong a word.</cbml:balloon>
+                    <cbml:balloon type="speech" who="">But I'm sure Mister Mann will want to tell you abou tit himself.</cbml:balloon>
+                    <cbml:balloon type="speech" who="">Oh!</cbml:balloon>
+                    <cbml:balloon type="speech" who="">One ;ast thing.</cbml:balloon>
+                    <cbml:balloon type="speech" who="">Even if he offers...</cbml:balloon>
+                    <cbml:balloon type="speech" who="">Do not shake his hand.</cbml:balloon>
+                    <cbml:balloon type="speech" who="">He forgets sometimes.</cbml:balloon>
+                </cbml:panel>
+            </div>
+            <div type="page" n="4">
+                <note type="pageDesc"> </note>
+                <cbml:panel characters="" n="1">
+                </cbml:panel>
+                <cbml:panel characters="will_reader" n="2">
+                    <cbml:caption>1850.</cbml:caption>
+                    <cbml:balloon type="speech" who="">"... to my dearest Maidservant Elizabeth, I, Zepheniah Mann *, leave the rest of my estate..."</cbml:balloon>
+                    <cbml:balloon type="speech" who="">"...to my faithful aide and tracker, Barnabas Hale of the savage Australias, I divest complete control of Mann Co. and--*</cbml:balloon>
+                    <cbml:caption>* See issue 97!</cbml:caption>
+                </cbml:panel>
+                <cbml:panel characters="Zepheniah_Mann" n="3">
+                    <cbml:balloon type="speech" who="">Skip me for now, mayor!</cbml:balloon>
+                    <cbml:balloon type="speech" who="">I like this cougar's pepper sauce!</cbml:balloon>
+                    <cbml:caption>COUGAR!</cbml:caption>
+                </cbml:panel>
+                <cbml:panel characters="Zepheniah_Mann" n="4">
+                    <cbml:balloon type="speech" who="">"...to my layabout, brain defective sons, Blutarch and Redford, I leave the greatest curse of all..."</cbml:balloon>
+                    <cbml:balloon type="speech" who="">"Partnership."</cbml:balloon>
+                    <cbml:balloon type="speech" who="">"What land I have purchased in this new world is to be split evenly between you both."</cbml:balloon>
+                </cbml:panel>
+                <cbml:panel characters="Blutarch Redmond" n="4">
+                    <cbml:balloon type="speech" who="">"You have wasted your lives bickering over nothing."</cbml:balloon>
+                    <cbml:balloon type="speech" who="">"And so I leave you dimwits something of consequence over which to feud."</cbml:balloon>
+                </cbml:panel>
+            </div>
+            <div type="page" n="5">
+                <note type="pageDesc"> </note>
+                <cbml:panel characters="" n="1">
+                    <cbml:caption>1890.</cbml:caption>
+                    <cbml:balloon type="speech" who="">Mister Conagher, I'm told you are a man of many ideas and few words.</cbml:balloon>
+                    <cbml:balloon type="speech" who="">So I'll get to the point.</cbml:balloon>
+                    <cbml:balloon type="speech" who="">Forty years ago, my brother and I inherited a considerable parcel of land.</cbml:balloon>
+                    <cbml:balloon type="speech" who="">To share.</cbml:balloon>
+                </cbml:panel>
+                <cbml:panel characters="" n="2">
+                    <cbml:balloon type="speech" who="">Naturally, I assembled a team of the world's deadliest mercenaries to take it all by force.</cbml:balloon>
+                    <cbml:balloon type="speech" who="">What I did not expect was that my idiot brother would think to do the same.</cbml:balloon>
+                    <cbml:balloon type="speech" who="">My ten-minute land grab became an intractable stalemate.</cbml:balloon>
+                    <cbml:balloon type="speech" who="">The solution?</cbml:balloon>
+                </cbml:panel>
+                <cbml:panel characters="" n="3">
+                    <cbml:balloon type="speech" who="">If I could not take my brother's land...</cbml:balloon>
+                    <cbml:balloon type="speech" who="">I would simply outlast him for it.</cbml:balloon>
+                    <cbml:balloon type="speech" who="">Look at my hands, Mister Conagher.</cbml:balloon>
+                </cbml:panel>
+            </div>
+            <div type="page" n="6">
+                <note type="pageDesc"> </note>
+                <cbml:panel characters="" n="1">
+                    <cbml:balloon type="speech" who=""></cbml:balloon>
+                    <cbml:balloon type="speech" who=""></cbml:balloon>
+                </cbml:panel>
+                <cbml:panel characters="" n="2">
+                    <cbml:balloon type="speech" who=""></cbml:balloon>
+                    <cbml:balloon type="speech" who=""></cbml:balloon>
+                    <cbml:balloon type="speech" who=""></cbml:balloon>
+                    <cbml:balloon type="speech" who=""></cbml:balloon>
+                    <cbml:balloon type="speech" who=""></cbml:balloon>
+                </cbml:panel>
+                <cbml:panel characters="" n="3">
+                    <cbml:balloon type="speech" who=""></cbml:balloon>
+                    <cbml:balloon type="speech" who=""></cbml:balloon>
+                    <cbml:balloon type="speech" who=""></cbml:balloon>
+                </cbml:panel>
+            </div>
+            <div type="page" n="7">
+                <note type="pageDesc"> </note>
+                <cbml:panel characters="" n="1">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+                <cbml:panel characters="" n="2">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+                <cbml:panel characters="" n="3">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+                <cbml:panel characters="" n="4">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+            </div>
+            <div type="page" n="8">
+                <note type="pageDesc"> </note>
+                <cbml:panel characters="" n="1">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+                <cbml:panel characters="" n="2">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+                <cbml:panel characters="" n="3">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+                <cbml:panel characters="" n="4">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+                <cbml:panel characters="" n="5">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+            </div>
+            <div type="page" n="9">
+                <note type="pageDesc"> </note>
+                <cbml:panel characters="" n="1">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+                <cbml:panel characters="" n="2">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+                <cbml:panel characters="" n="3">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+                <cbml:panel characters="" n="4">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+            </div>
+            <div type="page" n="10">
+                <note type="pageDesc"> </note>
+                <cbml:panel characters="" n="1">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+                <cbml:panel characters="Engineer" n="2">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+                <cbml:panel characters="Engineer" n="3">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+                <cbml:panel characters="" n="4">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+                <cbml:panel characters="Engineer" n="5">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+                <cbml:panel characters="Engineer" n="6">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+            </div>
+            <div type="page" n="11">
+                <note type="pageDesc"> </note>
+                <cbml:panel characters="Engineer" n="1">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+                <cbml:panel characters="" n="2">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+                <cbml:panel characters="" n="3">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+                <cbml:panel characters="Engineer" n="4">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+                <cbml:panel characters="" n="5">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+                <cbml:panel characters="Engineer" n="6">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+                <cbml:panel characters="" n="7">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+            </div>
+            <div type="page" n="12">
+                <note type="pageDesc"> </note>
+                <cbml:panel characters="" n="1">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+                <cbml:panel characters="Engineer" n="2">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+                <cbml:panel characters="Engineer" n="3">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+                <cbml:panel characters="Engineer" n="4">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+                <cbml:panel characters="Engineer" n="5">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+            </div>
+            <div type="page" n="13">
+                <note type="pageDesc"> </note>
+                <cbml:panel characters="Engineer" n="1">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+                <cbml:panel characters="Engineer" n="2">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+                <cbml:panel characters="Engineer" n="3">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+                <cbml:panel characters="Engineer" n="4">
+                    <cbml:balloon type="speech" who=""/>
+                </cbml:panel>
+            </div>
+        </body>
+    </text>
+</TEI>
