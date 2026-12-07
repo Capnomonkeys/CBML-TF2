@@ -5,7 +5,7 @@
     
     <pattern id="check-ids-and-refs">
         <let name="tf2RefIds"
-            value="doc('metaInfo/cbml-si.xml')//@xml:id => distinct-values()"/>
+            value="doc('cbml-si.xml')//@xml:id => distinct-values()"/>
         
         <rule context="@who | @characters | @ref">
             <let name="tokens" value="tokenize(normalize-space(.), '\s+')"/>
@@ -13,7 +13,7 @@
             <let name="badTokens"
                 value="$tokens[not(starts-with(., '#') and substring-after(., '#') = $tf2RefIds)]"/>
             
-            <assert test="empty($badTokens)" sqf:fix="pick-tf2-id">
+            <assert test="empty($badTokens)" sqf:fix="pick-tf2-id" role="info">
                 In <value-of select="current() ! name()"/>, these value(s) don't match an @xml:id in the cbml-si.xml:
                 <value-of select="string-join($badTokens, ', ')"/>.
                 Each value must be a # followed by a defined @xml:id.

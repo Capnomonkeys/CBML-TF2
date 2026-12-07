@@ -1,0 +1,151 @@
+head{
+    
+}
+
+body{
+    background: DimGrey;
+    color: chocolate;
+}
+
+div[class="panel"]{
+    margin: auto;
+    text-align: center;
+    background: #F8F8FF;
+    width: 70%;
+    box-shadow: 5px 5px 2px #454545;
+}
+
+section[class="page"]{
+    width: 60%;
+    margin: auto;
+    background: rgba(255, 218, 185, 0.9);
+    box-shadow: 10px 10px 5px grey;
+    padding-bottom: 10px;
+    float:left;
+}
+section[class="pageVisual"]{
+    float: right;
+    height:auto;
+    width:auto;
+    border: 10px solid black;
+}
+iframe{
+    transform: scale(5);
+    transform-origin: 0 0;
+}
+
+div[class="balloon speech"]{
+    font-size: 25px;
+    color: #000000;
+    margin:auto;
+    width:75%;
+    border:2px solid black;
+    border-radius:5px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+div[class="balloon sound"]{
+    margin:auto;
+    color: black;
+    font-size: 25px;
+    background-color:#e5e5e5;
+    width:45%;
+    border: 2px solid black;
+    border-radius:0px;
+}
+
+div[class="balloon thought"]{
+    margin:auto;
+    font-size: 20px;
+    background-color:#e5e5e5;
+    width:45%;
+    border-radius:25px;
+}
+
+h1{
+    text-align: center;
+    font-size: 50px;
+    background: white;
+    width: 30%;
+    margin: auto;
+}
+
+p[class="pageDesc"]{
+    text-align: center;
+    color: black;
+}
+
+p[class="panelDesc"]{
+    color: grey;
+}
+
+p[class="floatingText"]{
+    color: black;
+    font-size: 25px;
+}
+
+p[style*="red"]{
+    color: red;
+}
+
+.balloon[speaker="administrator"]{
+    color: #800080;
+    border:2px solid #800080;
+}
+
+.balloon[speaker="pauling"]{
+    color: #9932CC;
+    border:2px solid #9932CC;
+}
+
+.balloon[speaker="hale"]{
+    color: #8B4513;
+    border:2px solid #8B4513;
+}
+
+.balloon[speaker="scout"]{
+    color: #4682B4;
+    border:2px solid #4682B4;
+}
+
+.balloon[speaker="soldier"]{
+    color: #000080;
+    border:2px solid #000080;
+}
+
+.balloon[speaker="pyro"]{
+    color: #B22222;
+    border:2px solid #B22222;
+}
+
+.balloon[speaker="demoman"]{
+    color: #696969;
+    border:2px solid #696969;
+}
+
+.balloon[speaker="heavy"]{
+    color: #8B0000;
+    border:2px solid #8B0000;
+}
+
+.balloon[speaker="engineer"]{
+    color: #DEB887;
+    border:2px solid #DEB887;
+}
+
+.balloon[speaker="medic"]{
+    color: #FF4500;
+    border:2px solid #FF4500;
+}
+
+.balloon[speaker="sniper"]{
+    color: #DAA520;
+    border:2px solid #DAA520;
+}
+
+.balloon[speaker="spy"]{
+    color: #191970;
+    border:2px solid #191970;
+}
+
