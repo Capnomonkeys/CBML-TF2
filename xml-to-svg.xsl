@@ -22,16 +22,18 @@
     
     <xsl:output method="xml" indent="yes"/>
     
+    <xsl:variable name="cbml-collection" as="document-node()+" 
+        select="collection('xml/?select=*.xml')[base-uri() ! not(contains(., 'cbml-si'))]"/>
     
     <xsl:template match="/">
-        <svg width="100%">
+        <xsl:for-each select="$cbml-collection">
+            <xsl:variable name="filename" select="current() ! base-uri() ! tokenize(., '/')[last()] ! 
+            substring-before(., '.xml')"/>
+        <xsl:result-document href="docs/svg/{$filename}.svg">
+            <svg width="100%">
             <desc> SVG created from <xsl:apply-templates select="//title"/></desc>
             
-            <!-- I'm applying transform="translate()" to anticipate that I need a plot with y values in the 500s.
-                0,0 will move down the screen to 20, 500. 
-            See https://www.w3schools.com/graphics/svg_transformations.asp 
-            -->
-            <g transform="translate(20 100)"> 
+            <g transform="translate(20 50)"> 
                 <g class="wholeComic">
                     <!--<xsl:for-each select="//div[@type='page']">
                         <circle cx="{$x-spacer * position()}"
@@ -42,6 +44,7 @@
                             stroke-width="2"
                         />
                 </xsl:for-each>-->
+                    <text>SVG created from <xsl:apply-templates select="//title"/></text>
                     <xsl:comment>Total Pages: <xsl:value-of select="count(//div[@type='page'])"/></xsl:comment>
                 <xsl:for-each select="//div[@type='page']">
                     <xsl:variable name="currentPanel" select="position()"/>
@@ -63,5 +66,7 @@
                 </g>
             </g>
         </svg>  
+        </xsl:result-document>
+        </xsl:for-each>
     </xsl:template>
 </xsl:stylesheet>
