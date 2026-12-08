@@ -55,7 +55,11 @@
             </person>
             <person xml:id="oeming">
                <persName>Michael Avon Oeming</persName>
-               <note type="desc">A comicbook artist who worked on the older Team Fortess Comics. Worked on every comic from 2009-2011 except Meet The Director, True Meaning, and A Smissmas Story.</note>
+               <note type="desc">A comicbook artist who worked on the older Team Fortess Comics. Worked on every comic from 2009-2011 except Meet The Director, Loose Canon, True Meaning, and A Smissmas Story.</note>
+            </person>
+            <person xml:id="makani">
+               <persName>Heather "makani" Campbell</persName>
+               <note type="desc">An artist working at Valve who has worked as the main artist for the comics since Oeming's departure. She also designed the original appearance of The Administrator, which was purchased by Valve when she was formally hired.</note>
             </person>
          </listPerson>
          <div type="references"> 
@@ -64,68 +68,153 @@
             </div>
             <div type="items">
                <list sortKey="weaponry">
+                  <item xml:id="shotgun">
+                     <name>The Shotgun</name>
+                     <desc>
+                        "Blammo!"
+                        — Soldier firing his shotgun.
+                        
+                        A basic yet reliable gun shared by Soldier, Pyro, Heavy, and Engineer. Useful up close, such as against weakened enemies or unsuspecting deliverymen.
+                     </desc>
+                  </item>
                   <item xml:id="jarate">
-                     <name>Jarate Master</name>
-                     <desc></desc>
+                     <name>The Jarate "The Jar-based Karate!"</name>
+                     <desc>
+                        "Wreak havoc on your opponent's mental state, psychological well-being and trust in the inherent goodness of his fellow man!"
+                        — Jarate publicity blurb
+                        
+                        A glass jar filled with urine. The shame, raw technique, and complete and utter disregard for human decency causes enemies soaked in it to take extra damage.
+                     </desc>
+                  </item>
+                  <item xml:id="directhit">
+                     <name>The Direct Hit</name>
+                     <desc>
+                        "A high precision version of the standard-issue rocket launcher, the Direct Hit has been engineered from the ground up for Soldiers who have mastered the art of shooting at their targets instead of vaguely near them."
+                        — Direct Hit publicity blurb
+                        
+                        A "precision instrument" that shoots high speed, high damage rockets. Per it's name and MO however, the Direct Hit lacks practically any area-of-effect explosive damage, instead requiring... direct hits.
+                     </desc>
+                  </item>
+                  <item xml:id="eyelander">
+                     <name>The Eyelander</name>
+                     <desc>
+                        "You don’t kill a man by mucking about with rifles, arrows, rocks, or other long-distance rubbish. You kill him by grabbing the biggest bloody sword you can find, running up nice and close to him, and chopping the dumb bastard’s head off."
+                        — Eyelander publicity blurb
+                        
+                        An ancient haunted sword, and roommate of Demoman after the WAR! comic. The spirits power you up as you decapitate your enemies, but their presence steals some of your base lifeforce. Has developed opinions on ghost-based legal fiction.
+                     </desc>
                   </item>
                </list>
                <div type = "characters">
                   <list sortKey = "reoccuring-characters">
                      <item xml:id = "sc">
-                        <name>Scout</name>
-                        <desc></desc>
+                        <name>Jeremy "Scout" Willis</name>
+                        <desc>
+                           Location of Origin: Boston, Massachusetts, USA
+                           Role: Offense
+                           
+                           The youngest of eight boys from the south side of Boston, the Scout learned early how to problem solve with his fists. With seven older brothers on his side, fights tended to end before the runt of the litter could maneuver into punching distance, so the Scout trained himself to run. He ran everywhere, all the time, until he could beat his pack of mad dog siblings to the fray.</desc>
                      </item>
                      <item xml:id = "sp">
                         <name>Spy</name>
-                        <desc></desc>
+                        <desc>
+                           Country of Origin: France
+                           Role: Support
+                           
+                           He is a puzzle, wrapped in an enigma, shrouded in riddles, lovingly sprinkled with intrigue, express mailed to Mystery, Alaska, and LOOK OUT BEHIND YOU! but it is too late. You're dead. For he is the Spy - globetrotting rogue, lady killer (metaphorically) and mankiller (for real).</desc>
                      </item>
                      <item xml:id = "sn">
-                        <name>Sniper</name>
-                        <desc></desc>
+                        <name>Mick "Sniper" Mundee</name>
+                        <desc>
+                           Country of Origin: Australia
+                           Role: Support
+                           
+                           In his former life as a tracker of dangerous game in the unforgiving Australian outback, the Sniper would spend months by himself. Prolonged isolation taught him a valuable lesson: You don't have to rely on other people if you never miss.
+                        </desc>
                      </item>
                      <item xml:id = "so">
-                        <name>Soldier</name>
-                        <desc></desc>
+                        <name>Jane "Soldier" Doe</name>
+                        <desc>
+                           Location of Origin: Midwest, USA
+                           Role: Offense
+                           
+                           Though he wanted desperately to fight in World War 2, the Soldier was rejected from every branch of the U.S. military. Undaunted, he bought his own ticket to Europe. After arriving and finally locating Poland, the Soldier taught himself how to load and fire a variety of weapons before embarking on a Nazi killing spree for which he was awarded several medals that he designed and made himself. His rampage ended immediately upon hearing about the end of the war in 1949.
+                        </desc>
                      </item>
                      <item xml:id = "py">
                         <name>Pyro</name>
-                        <desc></desc>
+                        <desc>
+                           Location of Origin: Unknown
+                           Role: Offense
+                           
+                           Only two things are known for sure about the mysterious Pyro: he sets things on fire and he doesn't speak. In fact, only the part about setting things on fire is undisputed. Some believe his occasional rasping wheeze may be an attempt to communicate through a mouth obstructed by a filter and attached to lungs ravaged by constant exposure to his asbestos-lined suit. Either way, he's a fearsome, inscrutable, on-fire Frankenstein of a man - if he even is a man.
+                        </desc>
                      </item>
                      <item xml:id = "de">
-                        <name>Demoman</name>
-                        <desc></desc>
+                        <name>Tavish Finnegan "Demoman" DeGroot</name>
+                        <desc>
+                           Location of Origin: Ullapool, Scotland, United Kingdom
+                           Role: Defense
+                           
+                           A fierce temper, a fascination with all things explosive, and a terrible plan to kill the Loch Ness Monster cost the six year old Demoman his original set of adoptive parents. Later, back at the Crypt Grammar School for Orphans near Ullapool in the Scottish Highlands, the boy's bomb-making skills improved dramatically. His disposition and total number of intact eyeballs, however, did not.
+                        </desc>
                      </item>
                      <item xml:id = "he">
-                           <name>Heavy Weapons Guy</name>
-                           <desc></desc>
+                           <name>Mikhail "Misha" "Heavy Weapons Guy"</name>
+                           <desc>
+                              Country of Origin: Russia
+                              Role: Defense
+                              
+                              Like a hibernating bear, the Heavy appears to be a gentle giant. Also like a bear, confusing his deliberate, sleepy demeanor with gentleness will get you ripped limb from limb. Though he speaks simply and moves with an economy of energy that's often confused with napping, the Heavy isn't dumb, he's not your big friend, and he generally wishes you'd just shut up before he has to make you shut up.
+                           </desc>
                         </item>
                      <item xml:id = "en">
-                        <name>Engineer</name>
-                        <desc></desc>
+                        <name>Dr. Dell "Engineer" Conagher</name>
+                        <desc>
+                           Location of Origin: Bee Cave, Texas, USA
+                           Role: Defense
+                           
+                           This amiable, soft-spoken good ol' boy from tiny Bee Cave, Texas loves barbeque, guns, and higher education. Natural curiosity, ten years as a roughneck in the west Texas oilfields, and eleven hard science PhDs have trained him to design, build and repair a variety of deadly contraptions.
+                        </desc>
                      </item>
                      <item xml:id = "me">
-                        <name>Medic</name>
-                        <desc></desc>
+                        <name>Herbert Ludwig "Medic" Humbolt</name>
+                        <desc>
+                           Location of Origin: Stuttgart, Germany
+                           Role: Support
+                           
+                           What he lacks in compassion for the sick, respect for human dignity, and any sort of verifiable formal training in medicine, the Medic more than makes up for with a bottomless supply of giant needles and a trembling enthusiasm for plunging them into exposed flesh. Raised in Stuttgart, Germany during an era when the Hippocratic oath had been downgraded to an optional Hippocratic suggestion, the Medic considers healing a generally unintended side effect of satisfying his own morbid curiosity.
+                        </desc>
                      </item>
                      <item xml:id = "ad">
                         <name>Administrator</name>
-                        <desc></desc>
+                        <desc>
+                           The source of the mysterious, disembodied female voice that issues commands and announces vital events during rounds, and a mature and thoroughly evil mastermind of a woman, the Administrator possessed both a piercing gaze and the sort of voice that commands total and unwavering obedience... or else. Her general demeanor tended towards either slight anger or various stages of bitter disappointment. 
+                        </desc>
                      </item>
                      <item xml:id = "mp">
-                        <name>Ms. Pauling</name>
-                        <desc></desc>
+                        <name>Miss Flo Pauling</name>
+                        <desc>
+                           A loyal assistant to the Administrator. She performs a number of duties including reporting unusual background checks, ordering and delivery of goods, opening communication channels, and murders. Miss Pauling generally complies with her employer's views for fear of incurring her wrath, even if she does not necessarily agree with them.
+                        </desc>
                      </item>
                      <item xml:id = "sh">
                         <name>Saxton-Hale</name>
-                        <desc></desc>
+                        <desc>
+                           A daring Australian, former President and CEO of Mann Co., the star of many comics series, and the playable boss character in certain in-game modes. He is considered the fourth richest man in the USA. He was the sixth richest man in the US, but surpassed the fifth by wealth and the fourth by killing him in a harpoon duel. His favorite pastimes include fighting, drinking, and battling with ferocious animals. In fact, most kids sleep with a teddy bear at night, but Saxton Hale sleeps with an actual bear that he tamed while in the Brazilian Jungles. His identifying features include a bold mustache, rippling muscles, a crocodile-tooth lined hat, and a patch of rotating chest hair shaped like Australia. He also refuses to wear clothes on his upper body "for obvious reasons".
+                        </desc>
                      </item>
                      <item xml:id = "mb">
                         <name>Mr. Bidwell</name>
-                        <desc></desc>
+                        <desc>
+                           One of Saxton Hale's assistants, along with Mr. Reddy. His duties include serving Hale's meals and dealing with customer feedback. Bidwell is the creator of the new Mann Co. Weapons Catalogue, acting as a liaison between the manufacturers of various products and Mann Co.
+                        </desc>
                      </item>
                      <item xml:id = "mr">
                         <name>Mr. Reddy</name>
-                        <desc></desc>
+                        <desc>
+                           One of Saxton Hale's assistants, along with Mr. Bidwell. Specifically, he is Hale's accountant and takes his calls.
+                        </desc>
                      </item>
                   </list>
                   
@@ -136,18 +225,18 @@
                   <item xml:id ="cp">
                      <name>Capture Point</name>
                      <desc>
-                        
+                        Control Points (also known as capture points or simply points) are used as the main objective in Control Point, Territorial Control, and King of the Hill maps. In appearance, they are circular metallic platforms with a team-colored light in the center with their team logo hologrammed above it (neutral points have a white light and a question mark above them).
                      </desc>
                   </item>
                   <item xml:id ="int">
                      <name>Intellegence</name>
-                     <desc>    </desc>
+                     <desc>
+                        The Intelligence, also known as the "intel", "flag", or "briefcase", is the eponymous flag and objective of the Capture the Flag game mode. It is a team-colored briefcase sporting a complicated numbered lock pad on the front and papers protruding out of its joints.
+                     </desc>
                   </item>
                </list>
             </div>
-            
          </div>
-      
       </body>
    </text>
 </TEI>
