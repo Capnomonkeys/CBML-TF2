@@ -227,8 +227,9 @@
             <!--lsd: adds data for the speaker for css purposes-->
           <xsl:choose> 
               <xsl:when test="@type='speech'">
-              <span class="who" 
-                title="{$si-match/desc}">
+              <span class="who">
+                  <!-- title="{$si-match/desc}" -->
+                  <!-- Above was part of span, largely unimportant currently but could be redone -->
                 <xsl:value-of select="@who"/><xsl:text>: </xsl:text>
             </span>
                   <xsl:apply-templates/>
