@@ -106,10 +106,11 @@
                   </item>
                </list>
                <div type = "characters">
-                  <list sortKey = "reoccuring-characters">
+                  <list sortKey = "recurring-characters">
                      <item xml:id = "sc">
-                        <name>Jeremy "Scout" Willis</name>
+                        <name>Scout</name>
                         <desc>
+                           Real Name: Jeremy Willis
                            Location of Origin: Boston, Massachusetts, USA
                            Role: Offense
                            
@@ -118,14 +119,16 @@
                      <item xml:id = "sp">
                         <name>Spy</name>
                         <desc>
+                           Real Name: Unknown
                            Country of Origin: France
                            Role: Support
                            
                            He is a puzzle, wrapped in an enigma, shrouded in riddles, lovingly sprinkled with intrigue, express mailed to Mystery, Alaska, and LOOK OUT BEHIND YOU! but it is too late. You're dead. For he is the Spy - globetrotting rogue, lady killer (metaphorically) and mankiller (for real).</desc>
                      </item>
                      <item xml:id = "sn">
-                        <name>Mick "Sniper" Mundee</name>
+                        <name>Sniper</name>
                         <desc>
+                           Real Name: Mick Mundee
                            Country of Origin: Australia
                            Role: Support
                            
@@ -133,8 +136,9 @@
                         </desc>
                      </item>
                      <item xml:id = "so">
-                        <name>Jane "Soldier" Doe</name>
+                        <name>Soldier</name>
                         <desc>
+                           Real Name: Jane Doe
                            Location of Origin: Midwest, USA
                            Role: Offense
                            
@@ -144,6 +148,7 @@
                      <item xml:id = "py">
                         <name>Pyro</name>
                         <desc>
+                           Real Name: Unknown
                            Location of Origin: Unknown
                            Role: Offense
                            
@@ -151,8 +156,9 @@
                         </desc>
                      </item>
                      <item xml:id = "de">
-                        <name>Tavish Finnegan "Demoman" DeGroot</name>
+                        <name>Demoman</name>
                         <desc>
+                           Real Name: Tavish Finnegan DeGroot
                            Location of Origin: Ullapool, Scotland, United Kingdom
                            Role: Defense
                            
@@ -160,8 +166,9 @@
                         </desc>
                      </item>
                      <item xml:id = "he">
-                           <name>Mikhail "Misha" "Heavy Weapons Guy"</name>
+                           <name>Heavy</name>
                            <desc>
+                              Real Name: Mikhail "Misha"
                               Country of Origin: Russia
                               Role: Defense
                               
@@ -169,8 +176,9 @@
                            </desc>
                         </item>
                      <item xml:id = "en">
-                        <name>Dr. Dell "Engineer" Conagher</name>
+                        <name>Engineer</name>
                         <desc>
+                           Real Name: Dr. Dell Conagher
                            Location of Origin: Bee Cave, Texas, USA
                            Role: Defense
                            
@@ -178,8 +186,9 @@
                         </desc>
                      </item>
                      <item xml:id = "me">
-                        <name>Herbert Ludwig "Medic" Humbolt</name>
+                        <name>Medic</name>
                         <desc>
+                           Real Name: Herbert Ludwig Humbolt
                            Location of Origin: Stuttgart, Germany
                            Role: Support
                            
@@ -189,30 +198,50 @@
                      <item xml:id = "ad">
                         <name>Administrator</name>
                         <desc>
+                           Real Name: Unknown
+                           Location of Origin: Unknown
+                           Role: Announcer
+                           
                            The source of the mysterious, disembodied female voice that issues commands and announces vital events during rounds, and a mature and thoroughly evil mastermind of a woman, the Administrator possessed both a piercing gaze and the sort of voice that commands total and unwavering obedience... or else. Her general demeanor tended towards either slight anger or various stages of bitter disappointment. 
                         </desc>
                      </item>
                      <item xml:id = "mp">
-                        <name>Miss Flo Pauling</name>
+                        <name>Pauling</name>
                         <desc>
+                           Real Name: Miss Flo Pauling
+                           Location of Origin: Unknown
+                           Role: Assistant
+                           
                            A loyal assistant to the Administrator. She performs a number of duties including reporting unusual background checks, ordering and delivery of goods, opening communication channels, and murders. Miss Pauling generally complies with her employer's views for fear of incurring her wrath, even if she does not necessarily agree with them.
                         </desc>
                      </item>
                      <item xml:id = "sh">
-                        <name>Saxton-Hale</name>
+                        <name>SaxtonHale</name>
                         <desc>
+                           Real Name: Saxton Hale
+                           Location of Origin: Australia
+                           Role: CEO
+                           
                            A daring Australian, former President and CEO of Mann Co., the star of many comics series, and the playable boss character in certain in-game modes. He is considered the fourth richest man in the USA. He was the sixth richest man in the US, but surpassed the fifth by wealth and the fourth by killing him in a harpoon duel. His favorite pastimes include fighting, drinking, and battling with ferocious animals. In fact, most kids sleep with a teddy bear at night, but Saxton Hale sleeps with an actual bear that he tamed while in the Brazilian Jungles. His identifying features include a bold mustache, rippling muscles, a crocodile-tooth lined hat, and a patch of rotating chest hair shaped like Australia. He also refuses to wear clothes on his upper body "for obvious reasons".
                         </desc>
                      </item>
                      <item xml:id = "mb">
-                        <name>Mr. Bidwell</name>
+                        <name>MrBidwell</name>
                         <desc>
+                           Real Name: Mr. Bidwell
+                           Location of Origin: Unknown
+                           Role: Assistant
+                           
                            One of Saxton Hale's assistants, along with Mr. Reddy. His duties include serving Hale's meals and dealing with customer feedback. Bidwell is the creator of the new Mann Co. Weapons Catalogue, acting as a liaison between the manufacturers of various products and Mann Co.
                         </desc>
                      </item>
                      <item xml:id = "mr">
-                        <name>Mr. Reddy</name>
+                        <name>MrReddy</name>
                         <desc>
+                           Real Name: Mr. Reddy
+                           Location of Origin: Unknown
+                           Role: Assistant
+                           
                            One of Saxton Hale's assistants, along with Mr. Bidwell. Specifically, he is Hale's accountant and takes his calls.
                         </desc>
                      </item>

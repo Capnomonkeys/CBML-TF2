@@ -21,14 +21,14 @@ section[class="page"]{
     background: rgba(255, 218, 185, 0.9);
     box-shadow: 10px 10px 5px grey;
     padding-bottom: 10px;
-    float:left;
+    /*float:left;*/
 }
-section[class="pageVisual"]{
+/*section[class="pageVisual"]{
     float: right;
     height:auto;
     width:auto;
     border: 10px solid black;
-}
+}*/
 iframe{
     transform: scale(5);
     transform-origin: 0 0;

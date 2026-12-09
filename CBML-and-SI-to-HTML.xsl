@@ -22,7 +22,9 @@
     
    <xsl:variable name="site-index" as="document-node()" select="doc('xml/cbml-si.xml')"/>
  
-    <xsl:variable name="webComic-urlString" as="xs:string" select="'https://www.teamfortress.com/war/'"/>
+    <!--<xsl:variable name="webComic-urlString" as="xs:string" select="'https://www.teamfortress.com/war/'"/>-->
+    <!--For encoding comic view.-->
+    
    <!-- ____WHAT THIS XSLT STYLESHEET DOES________ -->
     <!--ebb: This is designed to process a collection of XML files and:
         * Make separate reading view HTML files, one for each XML document
@@ -109,7 +111,29 @@
 
                </xsl:result-document>
             </xsl:for-each>
-
+       
+       <xsl:for-each select="$site-index//list[@sortKey='recurring-characters']/item">
+               <xsl:variable name="character" select="name"/>
+               <xsl:result-document href="docs/xslt/characters/{$character}.html">
+                   <html>
+                       <head>
+                           <title><xsl:value-of select="$character"/></title>
+                           <link rel="stylesheet" type="text/css" href="../tf2style.css"/>
+                           <link rel="icon" type="image/png" href="../../materials/tflogoblue.png"/>
+                       </head>
+                       <body>
+                           <h2><xsl:value-of select="$character"/></h2>
+                           <img src="../../materials/characterpics/{$character}.png" alt="Character headshot"
+                           width="256" height="256"/>
+                           <p class="desc">
+                               <xsl:apply-templates select="desc"/>
+                           </p>
+                       </body>
+                   </html>
+                   
+               </xsl:result-document>
+           
+       </xsl:for-each>
    </xsl:template> 
     
     <!-- tocPage mode -->
@@ -142,10 +166,10 @@
             <section class="{@type}" id="page-{@n}">
                 <xsl:apply-templates/>
             </section>
-            <section class="pageVisual">
-                <!-- ebb: Adjust this for each comic: just testing for now! -->
+            <!--<section class="pageVisual">
+                <!-\- ebb: Adjust this for each comic: just testing for now! -\->
                 <iframe src="{@source}" title="current-page"/>
-            </section>
+            </section>-->
         </div>
         
     </xsl:template>
@@ -278,6 +302,12 @@
     <xsl:template match="floatingText">
         <p class="floatingText" style="{@rend}">
             Floating Text: 
+            <xsl:apply-templates/>
+        </p>
+    </xsl:template>
+    
+    <xsl:template match="desc">
+        <p style="white-space: pre-line">
             <xsl:apply-templates/>
         </p>
     </xsl:template>
