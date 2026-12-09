@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:cbml="http://www.cbml.org/ns/1.0"
+     width="100%">
+   <desc> SVG created from The Insult That Made a "Jarate Master" Out of Sniper</desc>
+   <g transform="translate(20 50)">
+      <g class="wholeComic">
+         <text>SVG created from The Insult That Made a "Jarate Master" Out of Sniper</text>
+         <!--Total Pages: 1-->
+         <g class="panelAmt"><!--panelAmt: 10-->
+            <line x1="0"
+                  x2="700"
+                  y1="30"
+                  y2="30"
+                  style="stroke:rgb(255, 0, 0);stroke-width:15"/>
+            <text x="790" y="35" style="text-anchor: middle">
+                            Page 1: 10 panel(s).
+                        </text>
+         </g>
+      </g>
+   </g>
+</svg>
