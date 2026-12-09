@@ -25,6 +25,8 @@
     <xsl:variable name="cbml-collection" as="document-node()+" 
         select="collection('xml/?select=*.xml')[base-uri() ! not(contains(., 'cbml-si'))]"/>
     
+    <xsl:variable name="site-index" as="document-node()" select="doc('xml/cbml-si.xml')"/>
+    
     <xsl:template match="/">
         <xsl:for-each select="$cbml-collection">
             <xsl:variable name="filename" select="current() ! base-uri() ! tokenize(., '/')[last()] ! 
@@ -67,6 +69,12 @@
             </g>
         </svg>  
         </xsl:result-document>
+        </xsl:for-each>
+        
+        
+        
+        <xsl:for-each select="$site-index//list[@sortKey='recurring-characters']/item">
+            
         </xsl:for-each>
     </xsl:template>
 </xsl:stylesheet>

@@ -98,7 +98,6 @@
                             <link rel="icon" type="image/png" href="../materials/tflogoblue.png"/>
                         </head>
                         <body>
-
                             <div id="reading-view">  
                                 <xsl:apply-templates select="descendant::titleStmt/title"/>
                                 <xsl:apply-templates select="descendant::div"/>
@@ -125,6 +124,7 @@
                            <h2><xsl:value-of select="$character"/></h2>
                            <img src="../../materials/characterpics/{$character}.png" alt="Character headshot"
                            width="256" height="256"/>
+                           <img src="../../svg/2009-05-20_The-Insult.svg"/>
                            <p class="desc">
                                <xsl:apply-templates select="desc"/>
                            </p>
