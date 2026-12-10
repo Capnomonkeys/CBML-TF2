@@ -31,23 +31,23 @@
                             Mann</emph> will see you now.</cbml:balloon>
                 </cbml:panel>
                 <cbml:panel characters="Engineer Miriam" n="4">
-                    <cbml:balloon type="speech" who="Engineer">Yes, ma'am.</cbml:balloon>
-                    <cbml:balloon type="speech" who="Engineer">Say, uh... That ain't an original
+                    <cbml:balloon type="speech" who="Engineer"  xml:id="p1-b1" next="#p1-b2">Yes, ma'am.</cbml:balloon>
+                    <cbml:balloon type="speech" who="Engineer" xml:id="p1-b2">Say, uh... That ain't an original
                             <emph rendition="b i">Kicasso</emph>, is it?</cbml:balloon>
                 </cbml:panel>
             </div>
             <div type="page" n="2">
                 <note type="pageDesc"> </note>
                 <cbml:panel characters="Engineer Miriam" n="1">
-                    <cbml:balloon type="speech" who="Miriam">What an <emph rendition="b i"
+                    <cbml:balloon type="speech" who="Miriam" xml:id="p2-b1" next="#p2-b2">What an <emph rendition="b i"
                             >excellent</emph> eye you have, mister Conagher.</cbml:balloon>
-                    <cbml:balloon type="speech" who="Miriam">It is. From his <emph rendition="b i"
+                    <cbml:balloon type="speech" who="Miriam" xml:id="p2-b2">It is. From his <emph rendition="b i"
                             >"Hunted In The Jungle"</emph> Period, I believe.</cbml:balloon>
                 </cbml:panel>
                 <cbml:panel characters="Engineer Miriam" n="2">
-                    <cbml:balloon type="speech" who="Engineer">Why don't you go ahead and call me
+                    <cbml:balloon type="speech" who="Engineer" xml:id="p2-b3" next="#p2-b4">Why don't you go ahead and call me
                             <emph rendition="b i">Dell</emph>, ma'am.</cbml:balloon>
-                    <cbml:balloon type="speech" who="Engineer">"Mister Conagher" was my <emph
+                    <cbml:balloon type="speech" who="Engineer" xml:id="p2-b4">"Mister Conagher" was my <emph
                             rendition="b i">grandfather's</emph> name.</cbml:balloon>
                     <cbml:balloon type="speech" who="Miriam">Yes. I remember.</cbml:balloon>
                 </cbml:panel>
@@ -59,24 +59,24 @@
                         relationship with the Manns, Dell?</cbml:balloon>
                 </cbml:panel>
                 <cbml:panel characters="Engineer" n="2">
-                    <cbml:balloon type="speech" who="Engineer">First I've heard he had one,
+                    <cbml:balloon type="speech" who="Engineer" xml:id="p3-b1" next="#p3-b2">First I've heard he had one,
                         ma'am.</cbml:balloon>
-                    <cbml:balloon type="speech" who="Engineer">Radigan Conagher was not a <emph rendition="b i">chatty</emph>
+                    <cbml:balloon type="speech" who="Engineer" xml:id="p3-b2">Radigan Conagher was not a <emph rendition="b i">chatty</emph>
                         man.</cbml:balloon>
                 </cbml:panel>
                 <cbml:panel characters="Engineer Miriam" n="3">
-                    <cbml:balloon type="speech" who="Miriam">Sixty years ago, your grandfather
+                    <cbml:balloon type="speech" who="Miriam" xml:id="p3-b3" next="#p3-b4">Sixty years ago, your grandfather
                         solved a rather... <emph rendition="b i">sensitive</emph> problem for us.</cbml:balloon>
-                    <cbml:balloon type="speech" who="Miriam">well...</cbml:balloon>
-                    <cbml:balloon type="speech" who="Miriam">Maybe "solved" is too strong a
+                    <cbml:balloon type="speech" who="Miriam" xml:id="p3-b4" next="#p3-b5">well...</cbml:balloon>
+                    <cbml:balloon type="speech" who="Miriam" xml:id="p3-b5" next="#p3-b6">Maybe "solved" is too strong a
                         word.</cbml:balloon>
-                    <cbml:balloon type="speech" who="Miriam">But I'm sure Mister Mann will want to
+                    <cbml:balloon type="speech" who="Miriam" xml:id="p3-b6">But I'm sure Mister Mann will want to
                         tell you abou tit himself.</cbml:balloon>
-                    <cbml:balloon type="speech" who="Miriam">Oh!</cbml:balloon>
-                    <cbml:balloon type="speech" who="Miriam">One ;ast thing.</cbml:balloon>
-                    <cbml:balloon type="speech" who="Miriam">Even if he <emph rendition="b i">offers</emph>...</cbml:balloon>
-                    <cbml:balloon type="speech" who="Miriam"><emph rendition="b i">Do not</emph> shake his hand.</cbml:balloon>
-                    <cbml:balloon type="speech" who="Miriam">He forgets sometimes.</cbml:balloon>
+                    <cbml:balloon type="speech" who="Miriam" xml:id="p3-b7" next="#p3-b8">Oh!</cbml:balloon>
+                    <cbml:balloon type="speech" who="Miriam" xml:id="p3-b8" next="#p3-b9">One ;ast thing.</cbml:balloon>
+                    <cbml:balloon type="speech" who="Miriam" xml:id="p3-b9" next="#p3-b10">Even if he <emph rendition="b i">offers</emph>...</cbml:balloon>
+                    <cbml:balloon type="speech" who="Miriam" xml:id="p3-b10" next="#p3-b11"><emph rendition="b i">Do not</emph> shake his hand.</cbml:balloon>
+                    <cbml:balloon type="speech" who="Miriam" xml:id="p3-b11">He forgets sometimes.</cbml:balloon>
                 </cbml:panel>
             </div>
             <div type="page" n="4">
@@ -93,9 +93,9 @@
                     <cbml:caption>* See issue 97!</cbml:caption>
                 </cbml:panel>
                 <cbml:panel characters="Barnabus_Hale" n="3">
-                    <cbml:balloon type="speech" who="Barnabus_Hale">Skip me for now,
+                    <cbml:balloon type="speech" who="Barnabus_Hale" xml:id="p4-b1" next="#p4-b2">Skip me for now,
                         mayor!</cbml:balloon>
-                    <cbml:balloon type="speech" who="Barnabus_Hale">I like this cougar's <emph rendition="b i">pepper
+                    <cbml:balloon type="speech" who="Barnabus_Hale" xml:id="p4-b2">I like this cougar's <emph rendition="b i">pepper
                         sauce!</emph></cbml:balloon>
                     <cbml:caption>COUGAR!</cbml:caption>
                 </cbml:panel>
@@ -103,8 +103,8 @@
                     <cbml:balloon type="speech" who="Mayor">"...to my layabout, brain defective
                         sons, <emph rendition="b i">Blutarch and Redford</emph>, I leave the greatest curse of
                         all..."</cbml:balloon>
-                    <cbml:balloon type="speech" who="Mayor"><emph rendition="b i">"Partnership."</emph></cbml:balloon>
-                    <cbml:balloon type="speech" who="Mayor">"What <emph rendition="b i">land</emph> I have purchased in this new
+                    <cbml:balloon type="speech" who="Mayor" xml:id="p4-b3" next="#p4-b4"><emph rendition="b i">"Partnership."</emph></cbml:balloon>
+                    <cbml:balloon type="speech" who="Mayor" xml:id="p4-b4">"What <emph rendition="b i">land</emph> I have purchased in this new
                         world is to be <emph rendition="b i">split evenly between</emph> you both."</cbml:balloon>
                 </cbml:panel>
                 <cbml:panel characters="Blutarch Redmond" n="4">
@@ -118,27 +118,27 @@
                 <note type="pageDesc"> </note>
                 <cbml:panel characters="Radigan_Conagher" n="1">
                     <cbml:caption>1890.</cbml:caption>
-                    <cbml:balloon type="speech" who="Blutarch">Mister Conagher, I'm told you are a
+                    <cbml:balloon type="speech" who="Blutarch" xml:id="p5-b1" next="#p5-b2">Mister Conagher, I'm told you are a
                         man of many ideas and few words.</cbml:balloon>
-                    <cbml:balloon type="speech" who="Blutarch">So I'll get to the
+                    <cbml:balloon type="speech" who="Blutarch" xml:id="p5-b2" next="#p5-b3">So I'll get to the
                         point.</cbml:balloon>
-                    <cbml:balloon type="speech" who="Blutarch">Forty years ago, my brother and I
+                    <cbml:balloon type="speech" who="Blutarch" xml:id="p5-b3" next="#p5-b4">Forty years ago, my brother and I
                         inherited a <emph rendition="b i">considerable</emph> parcel of land.</cbml:balloon>
-                    <cbml:balloon type="speech" who="Blutarch">To <emph rendition="b i">share</emph>.</cbml:balloon>
+                    <cbml:balloon type="speech" who="Blutarch" xml:id="p5-b4" next="#p5-b5">To <emph rendition="b i">share</emph>.</cbml:balloon>
                 </cbml:panel>
                 <cbml:panel n="2">
-                    <cbml:balloon type="speech" who="Blutarch">Naturally, I assembled a team of the
+                    <cbml:balloon type="speech" who="Blutarch" xml:id="p5-b5">Naturally, I assembled a team of the
                         world's deadliest <emph rendition="b i">mercenaries</emph> to take it all by force.</cbml:balloon>
-                    <cbml:balloon type="speech" who="Blutarch">What I did <emph rendition="b i">not</emph> expect was that my
+                    <cbml:balloon type="speech" who="Blutarch" xml:id="p5-b6" next="#p5-b7">What I did <emph rendition="b i">not</emph> expect was that my
                         idiot brother would think to do the <emph rendition="b i">same</emph>.</cbml:balloon>
-                    <cbml:balloon type="speech" who="Blutarch">My ten-minute land grab became an
+                    <cbml:balloon type="speech" who="Blutarch" xml:id="p5-b7" next="#p5-b8">My ten-minute land grab became an
                         intractable <emph rendition="b i">stalemate</emph>.</cbml:balloon>
-                    <cbml:balloon type="speech" who="Blutarch">The solution?</cbml:balloon>
+                    <cbml:balloon type="speech" who="Blutarch" xml:id="p5-b8" next="#p5-b9">The solution?</cbml:balloon>
                 </cbml:panel>
                 <cbml:panel characters="Blutarch" n="3">
-                    <cbml:balloon type="speech" who="Blutarch">If I could not <emph rendition="b i">take</emph> my brother's
+                    <cbml:balloon type="speech" who="Blutarch" xml:id="p5-b9" next="#p5-b10">If I could not <emph rendition="b i">take</emph> my brother's
                         land...</cbml:balloon>
-                    <cbml:balloon type="speech" who="Blutarch">I would simply <emph rendition="b i">outlast</emph> him for
+                    <cbml:balloon type="speech" who="Blutarch" xml:id="p5-b10">I would simply <emph rendition="b i">outlast</emph> him for
                         it.</cbml:balloon>
                     <cbml:balloon type="speech" who="Blutarch">Look at my hands, Mister
                         Conagher.</cbml:balloon>
@@ -147,19 +147,19 @@
             <div type="page" n="6">
                 <note type="pageDesc"> </note>
                 <cbml:panel characters="Blutarch" n="1">
-                    <cbml:balloon type="speech" who="Blutarch">I have never worked a <emph rendition="b i">day in my life</emph>
+                    <cbml:balloon type="speech" who="Blutarch" xml:id="p6-b1" next="#p6-b2">I have never worked a <emph rendition="b i">day in my life</emph>
                         with them. They are the smooth hands of a <emph rendition="b i">baby</emph>.</cbml:balloon>
-                    <cbml:balloon type="speech" who="Blutarch">I have mounted an <emph rendition="b i">epic campaign of
+                    <cbml:balloon type="speech" who="Blutarch" xml:id="p6-b2" next="#p6-b3">I have mounted an <emph rendition="b i">epic campaign of
                         leigure</emph> against the ravages of time.</cbml:balloon>
                 </cbml:panel>
                 <cbml:panel characters="Blutarch" n="2">
-                    <cbml:balloon type="speech" who="Blutarch">Waiting for <emph rendition="b i">nature</emph> to do to my
+                    <cbml:balloon type="speech" who="Blutarch" xml:id="p6-b3">Waiting for <emph rendition="b i">nature</emph> to do to my
                         brother what men could <emph rendition="b i">not</emph>.</cbml:balloon>
-                    <cbml:balloon type="speech" who="Blutarch">And yet here we are at the
+                    <cbml:balloon type="speech" who="Blutarch" xml:id="p6-b4" next="#p6-b5">And yet here we are at the
                         end.</cbml:balloon>
-                    <cbml:balloon type="speech" who="Blutarch">And he...</cbml:balloon>
-                    <cbml:balloon type="speech" who="Blutarch">Won't...</cbml:balloon>
-                    <cbml:balloon type="speech" who="Blutarch"><emph rendition="b">Die</emph>.</cbml:balloon>
+                    <cbml:balloon type="speech" who="Blutarch" xml:id="p6-b5" next="#p6-b6">And he...</cbml:balloon>
+                    <cbml:balloon type="speech" who="Blutarch" xml:id="p6-b6" next="#p6-b7">Won't...</cbml:balloon>
+                    <cbml:balloon type="speech" who="Blutarch" xml:id="p6-b7"><emph rendition="b">Die</emph>.</cbml:balloon>
                 </cbml:panel>
                 <cbml:panel characters="Blutarch Redford Zepheniah_Mann" n="3">
                     <cbml:balloon type="speech" who="Blutarch">I <emph rendition="b i">must</emph> outlive my
@@ -189,14 +189,14 @@
                         <emph rendition="b i">rain</emph>, Mister Conagher.</cbml:balloon>
                 </cbml:panel>
                 <cbml:panel characters="Administrator Mister_Conagher" n="3">
-                    <cbml:balloon type="speech" who="Administrator">Come <emph rendition="b i">in</emph>. You're soaked to the
+                    <cbml:balloon type="speech" who="Administrator" xml:id="p8-b1" next="#p8-b2">Come <emph rendition="b i">in</emph>. You're soaked to the
                         <emph rendition="b i">bone</emph>, poor thing.</cbml:balloon>
                     <cbml:balloon type="speech" who="Mister_Conagher">Who-</cbml:balloon>
-                    <cbml:balloon type="speech" who="Administrator">It will save us a lot of time if
+                    <cbml:balloon type="speech" who="Administrator" xml:id="p8-b2">It will save us a lot of time if
                         you don't ask who I am or how I know what I know.</cbml:balloon>
-                    <cbml:balloon type="speech" who="Administrator">Who I <emph rendition="b i">am</emph> does not concern
+                    <cbml:balloon type="speech" who="Administrator" xml:id="p8-b3" next="#p8-b4">Who I <emph rendition="b i">am</emph> does not concern
                         you</cbml:balloon>
-                    <cbml:balloon type="speech" who="Administrator">What I <emph rendition="b i">know</emph> is that you've
+                    <cbml:balloon type="speech" who="Administrator" xml:id="p8-b4">What I <emph rendition="b i">know</emph> is that you've
                         agreed to build Blutarch Mann a machine that will prolong his life
                         indefinitely.</cbml:balloon>
                     <cbml:balloon type="speech" who="Mister_Conagher">Yes ma'am.</cbml:balloon>
@@ -207,9 +207,9 @@
                     <cbml:balloon type="speech" who="Mister_Conagher">No, ma'am.</cbml:balloon>
                 </cbml:panel>
                 <cbml:panel characters="Administrator" n="5">
-                    <cbml:balloon type="speech" who="Administrator">No, I didn't think
+                    <cbml:balloon type="speech" who="Administrator" xml:id="p8-b5" next="#p8-b6">No, I didn't think
                         so.</cbml:balloon>
-                    <cbml:balloon type="speech" who="Administrator">So let me propose an
+                    <cbml:balloon type="speech" who="Administrator" xml:id="p8-b6">So let me propose an
                         <emph rendition="b i">alternative</emph>.</cbml:balloon>
                 </cbml:panel>
             </div>
@@ -220,14 +220,14 @@
                         Australians have <emph rendition="b i">outpaced the world</emph> in technology.</cbml:balloon>
                     <cbml:balloon type="speech" who="Administrator">And this is confounding, since
                         by all appearances they are a nation of <emph rendition="b i">idiots</emph>.</cbml:balloon>
-                    <cbml:balloon type="speech" who="Administrator">Teleportation. Cloaking. The
+                    <cbml:balloon type="speech" who="Administrator" xml:id="p9-b1" next="#p9-b2">Teleportation. Cloaking. The
                         entire <emph rendition="b i">spectrum</emph> of the moustache sciences.</cbml:balloon>
                 </cbml:panel>
                 <cbml:panel characters="Radigan_Conagher Administrator" n="2">
-                    <cbml:balloon type="speech" who="Administrator">Every on eof mankind's
+                    <cbml:balloon type="speech" who="Administrator" xml:id="p9-b2" next="#p9-b3">Every on eof mankind's
                         innovations now comes from the lager-pickled brain of an
                         Australian.</cbml:balloon>
-                    <cbml:balloon type="speech" who="Administrator">Because of <emph rendition="b i">this</emph>.</cbml:balloon>
+                    <cbml:balloon type="speech" who="Administrator" xml:id="p9-b3">Because of <emph rendition="b i">this</emph>.</cbml:balloon>
                     <cbml:balloon type="speech" who="Radigan_Conagher"><emph rendition="b i">Gold?</emph></cbml:balloon>
                     <cbml:balloon type="speech" who="Administrator">Not gold, Mister Conagher.
                         <emph rendition="b i">Australium</emph>.</cbml:balloon>
@@ -235,25 +235,25 @@
                         of a man boxin' a kangaroo on it?</cbml:balloon>
                 </cbml:panel>
                 <cbml:panel characters="Administrator" n="3">
-                    <cbml:balloon type="speech" who="Administrator">It's how they choose their kind.
+                    <cbml:balloon type="speech" who="Administrator" xml:id="p9-b4" next="#p9-b5">It's how they choose their kind.
                         As I said, idiots.</cbml:balloon>
-                    <cbml:balloon type="speech" who="Administrator">Idiots rather accidentally
+                    <cbml:balloon type="speech" who="Administrator" xml:id="p9-b5" next="#p9-b6">Idiots rather accidentally
                         stranded atop the planet's only deposit of a <emph rendition="b i">transformative new
                         element</emph>.</cbml:balloon>
-                    <cbml:balloon type="speech" who="Administrator">They're fanaticallysecretive
+                    <cbml:balloon type="speech" who="Administrator" xml:id="p9-b6" next="#p9-b7">They're fanaticallysecretive
                         about it. But I've spent the last decade <emph rendition="b i">hunting</emph> it, ounce by
                         ounce.</cbml:balloon>
-                    <cbml:balloon type="speech" who="Administrator">I've managed to amass a hundred
+                    <cbml:balloon type="speech" who="Administrator" xml:id="p9-b7">I've managed to amass a hundred
                         pounds. It's <emph rendition="b i">yours</emph>.</cbml:balloon>
                 </cbml:panel>
                 <cbml:panel characters="Radigan_Conagher Administrator" n="4">
-                    <cbml:balloon type="speech" who="Administrator">Think, Mister Conagher-if this
+                    <cbml:balloon type="speech" who="Administrator" xml:id="p9-b8" next="#p9-b9">Think, Mister Conagher-if this
                         element can make a genius out of an <emph rendition="b i">Australian</emph>...</cbml:balloon>
-                    <cbml:balloon type="speech" who="Administrator">...What would it do for a man of
+                    <cbml:balloon type="speech" who="Administrator" xml:id="p9-b9">...What would it do for a man of
                         <emph rendition="b i">your</emph> faculties?</cbml:balloon>
-                    <cbml:balloon type="speech" who="Administrator">Use it to build Blutarch Mann
+                    <cbml:balloon type="speech" who="Administrator" xml:id="p9-b10" next="#p9-b10">Use it to build Blutarch Mann
                         his immortality machine if you must. All I ask...</cbml:balloon>
-                    <cbml:balloon type="speech" who="Administrator">Is that you build one for
+                    <cbml:balloon type="speech" who="Administrator" xml:id="p9-b11">Is that you build one for
                         <emph rendition="b i">Redmond</emph> Mann as well.</cbml:balloon>
                 </cbml:panel>
             </div>
@@ -261,21 +261,21 @@
                 <note type="pageDesc"> </note>
                 <cbml:panel characters="Blutarch Meriam" n="1">
                     <cbml:caption>Present day.</cbml:caption>
-                    <cbml:balloon type="speech" who="Blutarch">And then waht do you think my
+                    <cbml:balloon type="speech" who="Blutarch" xml:id="p10-b1" next="#p10-b2">And then waht do you think my
                         <emph rendition="b i">rat-stink twin brother</emph> did?</cbml:balloon>
-                    <cbml:balloon type="speech" who="Blutarch">He built one <emph rendition="b i">too, that's
+                    <cbml:balloon type="speech" who="Blutarch" xml:id="p10-b2" next="#p10-b3">He built one <emph rendition="b i">too, that's
                         what!</emph></cbml:balloon>
-                    <cbml:balloon type="speech" who="Blutarch">I'm no closer to beating him than a
+                    <cbml:balloon type="speech" who="Blutarch" xml:id="p10-b3" next="#p10-b4">I'm no closer to beating him than a
                         was a <emph rendition="b i">hundred years ago!</emph></cbml:balloon>
-                    <cbml:balloon type="speech" who="Blutarch">And what's worse, your <emph rendition="b i">lummox of a
+                    <cbml:balloon type="speech" who="Blutarch" xml:id="p10-b4" next="#p10-b5">And what's worse, your <emph rendition="b i">lummox of a
                         grandfather</emph> didn't even build it right! This infernal thing is a
                         <emph rendition="b i">lemon!</emph></cbml:balloon>
-                    <cbml:balloon type="speech" who="Blutarch">I've barely cheated death out of a
+                    <cbml:balloon type="speech" who="Blutarch" xml:id="p10-b5" next="#p10-b6">I've barely cheated death out of a
                         <emph rendition="b i">half-century</emph> with this piece of junk and it's already breaking
                         down!</cbml:balloon>
-                    <cbml:balloon type="speech" who="Blutarch">The way I see it, he was your
+                    <cbml:balloon type="speech" who="Blutarch" xml:id="p10-b6" next="#p10-b7">The way I see it, he was your
                         grandfather! And you're on <emph rendition="b i">my</emph> payroll!</cbml:balloon>
-                    <cbml:balloon type="speech" who="Blutarch"><emph rendition="b">Fix it!</emph></cbml:balloon>
+                    <cbml:balloon type="speech" who="Blutarch" xml:id="p10-b7"><emph rendition="b">Fix it!</emph></cbml:balloon>
                 </cbml:panel>
                 <cbml:panel characters="Engineer" n="2"> </cbml:panel>
                 <cbml:panel characters="Engineer Blutarch" n="3">
@@ -289,9 +289,9 @@
                         grandfather's blueprints?</cbml:balloon>
                 </cbml:panel>
                 <cbml:panel characters="Engineer" n="5">
-                    <cbml:balloon type="speech" who="Engineer">Well now, <emph rendition="b i">that's</emph> a different
+                    <cbml:balloon type="speech" who="Engineer" xml:id="p10-b8" next="#p10-b9">Well now, <emph rendition="b i">that's</emph> a different
                         story.</cbml:balloon>
-                    <cbml:balloon type="speech" who="Engineer">Heh. Not much hope'a <emph rendition="b i">that</emph>, though.
+                    <cbml:balloon type="speech" who="Engineer" xml:id="p10-b9">Heh. Not much hope'a <emph rendition="b i">that</emph>, though.
                         The old man had 'em-</cbml:balloon>
                 </cbml:panel>
                 <cbml:panel characters="Engineer BLutarch" n="6">
@@ -304,28 +304,28 @@
                 <cbml:panel characters="Engineer Blutarch" n="1">
                     <cbml:balloon type="speech" who="Blutarch">Yes, yes, I dug up your grandfather
                         and looted his corpse.</cbml:balloon>
-                    <cbml:balloon type="speech" who="Blutarch">If it makes you feel any better,
+                    <cbml:balloon type="speech" who="Blutarch" xml:id="p11-b1" next="#p11-b2">If it makes you feel any better,
                         those scribblings have been the <emph rendition="b i">bane</emph> of my existence for sixty
                         years.</cbml:balloon>
-                    <cbml:balloon type="speech" who="Blutarch">I've spent a <emph rendition="b i">small fortune</emph> trying to
+                    <cbml:balloon type="speech" who="Blutarch" xml:id="p11-b2" next="#p11-b3">I've spent a <emph rendition="b i">small fortune</emph> trying to
                         decipher them.</cbml:balloon>
                 </cbml:panel>
                 <cbml:panel characters="Blutarch" n="2">
-                    <cbml:balloon type="speech" who="Blutarch">Gibberish. Every last
+                    <cbml:balloon type="speech" who="Blutarch" xml:id="p11-b3" next="#p11-b4">Gibberish. Every last
                         page.</cbml:balloon>
-                    <cbml:balloon type="speech" who="Blutarch">You may <emph rendition="b i">borrow</emph> it.</cbml:balloon>
+                    <cbml:balloon type="speech" who="Blutarch" xml:id="p11-b4">You may <emph rendition="b i">borrow</emph> it.</cbml:balloon>
                     <cbml:balloon type="speech" who="Blutarch">All I ask is that you</cbml:balloon>
                 </cbml:panel>
                 <cbml:panel characters="Blutarch" n="3"> </cbml:panel>
                 <cbml:panel characters="Engineer" n="4"> </cbml:panel>
                 <cbml:panel characters="Blutarch" n="5"> </cbml:panel>
                 <cbml:panel characters="Engineer" n="6">
-                    <cbml:balloon type="speech" who="Engineer">Uh... Sir?</cbml:balloon>
-                    <cbml:balloon type="speech" who="Engineer">Is he alright?</cbml:balloon>
+                    <cbml:balloon type="speech" who="Engineer" xml:id="p11-b5" next="#p11-b6">Uh... Sir?</cbml:balloon>
+                    <cbml:balloon type="speech" who="Engineer" xml:id="p11-b6">Is he alright?</cbml:balloon>
                 </cbml:panel>
                 <cbml:panel characters="Meriam" n="7">
-                    <cbml:balloon type="speech" who="Meriam">Give him a moment, dear.</cbml:balloon>
-                    <cbml:balloon type="speech" who="Meriam">He's just dead.</cbml:balloon>
+                    <cbml:balloon type="speech" who="Meriam" xml:id="p11-b7" next="#p11-b8">Give him a moment, dear.</cbml:balloon>
+                    <cbml:balloon type="speech" who="Meriam" xml:id="p11-b8">He's just dead.</cbml:balloon>
                 </cbml:panel>
             </div>
             <div type="page" n="12">
@@ -338,18 +338,18 @@
                 </cbml:panel>
                 <cbml:panel characters="Engineer Blutarch" n="3"> </cbml:panel>
                 <cbml:panel characters="Engineer Blutarch" n="4">
-                    <cbml:balloon type="speech" who="Blutarch">Every day I'm dead a little <emph rendition="b i">longer</emph>,
+                    <cbml:balloon type="speech" who="Blutarch" xml:id="p12-b1" next="#p12-b2">Every day I'm dead a little <emph rendition="b i">longer</emph>,
                         Mister Conagher.</cbml:balloon>
-                    <cbml:balloon type="speech" who="Blutarch">I have <emph rendition="b i">seen</emph> the other
+                    <cbml:balloon type="speech" who="Blutarch" xml:id="p12-b2" next="#p12-b3">I have <emph rendition="b i">seen</emph> the other
                         side</cbml:balloon>
-                    <cbml:balloon type="speech" who="Blutarch">There is <emph rendition="b i">nothing</emph>
+                    <cbml:balloon type="speech" who="Blutarch" xml:id="p12-b4" next="#p12-b4">There is <emph rendition="b i">nothing</emph>
                         there.</cbml:balloon>
-                    <cbml:balloon type="speech" who="Blutarch"><emph rendition="b">Fix. This. Machine.</emph></cbml:balloon>
+                    <cbml:balloon type="speech" who="Blutarch" xml:id="p12-b5"><emph rendition="b">Fix. This. Machine.</emph></cbml:balloon>
                 </cbml:panel>
                 <cbml:panel characters="Engineer BLutarch" n="5">
-                    <cbml:balloon type="speech" who="Engineer">I appreciate that you're my <emph rendition="b i">employer</emph>,
+                    <cbml:balloon type="speech" who="Engineer" xml:id="p12-b6" next="#p12-b7">I appreciate that you're my <emph rendition="b i">employer</emph>,
                         and an old man besides...</cbml:balloon>
-                    <cbml:balloon type="speech" who="Engineer">But if you don't take your goddamn
+                    <cbml:balloon type="speech" who="Engineer" xml:id="p12-b7">But if you don't take your goddamn
                         hands off me I will break you in <emph rendition="b i">half</emph>.</cbml:balloon>
                 </cbml:panel>
                 <cbml:panel characters="Engineer BLutarch" n="6">
