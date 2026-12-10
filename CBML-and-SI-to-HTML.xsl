@@ -8,6 +8,8 @@
     version="3.0">
     <!-- ebb: I added back the xs: for casting to strings, dates, etc. -->
     
+    <!--2026-12-10: TO ADD: More character data in sidenav for reading view pages + the SVG constructions for character pages. -->
+    
     <xsl:output method="xhtml" html-version="5" omit-xml-declaration="yes" 
         include-content-type="no" indent="yes"/>
     
@@ -92,6 +94,7 @@
             <!-- ____________________________________________________________________ -->
             <xsl:for-each select="$cbml-collection">
                 <!--<xsl:sort select="base-uri()! tokenize(.,'/')[last()]"/>-->
+                <xsl:variable name="currentFile" as="document-node()" select="current()"/>
                 <xsl:variable name="filename" select="current() ! base-uri() ! tokenize(., '/')[last()] ! 
                     substring-before(., '.xml')"/>
                 <xsl:result-document href="docs/xslt-out/{$filename}.html">
@@ -113,8 +116,16 @@
                                     <xsl:for-each select="current()//cbml:panel/@characters ! 
                                         tokenize(., '\s+') => distinct-values()">
                                       <xsl:if test="$site-index//item[name=current()]"> 
+                                          <xsl:variable name="firstApp" select="$currentFile//cbml:panel[contains(@characters, current())][1]"/>
+                                          
                                           <li><a href="characters/{current()}.html">
-                                              <xsl:value-of select="current()"/></a> </li>
+                                              <xsl:value-of select="current()"/></a>: First appearance 
+                                          
+                                          <!-- ebb: TO OUTPUT: Make use of firstApp, and construct a direct internal link to that id.
+                                          This depends on how you've constructed the id below.
+                                          Also, maybe the COUNT of panels in which they appear?
+                                          -->
+                                          </li>
                                       </xsl:if>
                                     </xsl:for-each>
                                 </ol>
