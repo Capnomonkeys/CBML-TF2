@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schemas/out/cbml.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schemas/out/cbml.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:cbml="http://www.cbml.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title/>
+                <author>Valve Corporation</author>
+                <author>Michael Oeming</author>
+            </titleStmt>
+            <publicationStmt>
+                <p>By Valve Corporation. Published September 30th, 2010.</p>
+            </publicationStmt>
+            <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="page" n="1">
+                <note type="pageDesc"> </note>
+                <cbml:panel n="1">
+                    <cbml:balloon type="speech" who="Saxton_Hale"><emph rendition="b i">Blast it, Darling! This is</emph> <emph rendition="b i red">wrong!</emph></cbml:balloon>
+                    <cbml:balloon type="speech" who="Saxton_Hale" xml:id="p1-b1" next="#p1-b2">Hunting's <emph rendition="b i">supposed</emph> to be about tracking the most dangerous bloody killing machines on Earth! Then <emph rendition="b i">punching</emph> them until you lose your watch!</cbml:balloon>
+                </cbml:panel>
+                <cbml:panel characters="Saxton_Hale Darling" n="2">
+                    <cbml:balloon type="speech" who="Saxton_Hale" xml:id="p1-b2">You don't put them behind <emph rendition="b i">bars!</emph></cbml:balloon>
+                </cbml:panel>
+                <cbml:panel characters="Saxton_Hale Darling" n="3">
+                    <cbml:balloon type="speech" who="Darling" xml:id="p1-b3" next="#p1-b4">A hunter needs his <emph rendition="b i">trophies</emph>, Saxton.</cbml:balloon>
+                    <cbml:balloon type="speech" who="Darling" xml:id="p1-b4" next="#p1-b5">You of all people should understand that.</cbml:balloon>
+                    <cbml:balloon type="speech" who="Darling" xml:id="p1-b5" next="#p1-b6">You were my best student, once.</cbml:balloon>
+                    <cbml:balloon type="speech" who="Darling" xml:id="p1-b6">Before you gave it all up. For <emph rendition="b i">her</emph>.</cbml:balloon>
+                </cbml:panel>
+                <cbml:panel characters="Saxton_Hale Darling" n="4">
+                    <cbml:balloon type="speech" who="Saxton_Hale">Nooo</cbml:balloon>
+                    <cbml:caption><emph rendition="yellow">Nemesis kick!</emph></cbml:caption>
+                </cbml:panel>
+            </div>
+            <div type="page" n="2">
+                <note type="pageDesc"> </note>
+                <cbml:panel characters="Saxton_Hale" n="1">
+                    <cbml:caption>Your eyes didn't just deceive you, reader! I -- <emph rendition="b i">Saxton Hale</emph> -- 
+                        just had a <emph rendition="b i">dramatic confrontation</emph> with my nemesis and former mentor, <emph rendition="b i">Charles 
+                        Darling!</emph></cbml:caption>
+                    <cbml:caption>Those other adventure rags would have saved a gem like that for the 
+                        <emph rendition="b i">climactic ending</emph> to a four-part story! <emph rendition="b i">Not here!</emph> At Mann Co., we know your time 
+                        is <emph rendition="b i">precious</emph>. Only wetnurses and jazz guitarists want to sit around reading page 
+                        after page of character development just to find out why people are fighting. <emph rendition="b i">Our 
+                        comics cut right to the fights</emph>. Half the time I don't even know why I'm hitting 
+                        something!</cbml:caption>
+                    <cbml:balloon type="speech" who="Saxton_Hale"><emph rendition="b i pink">Darrrling!</emph></cbml:balloon>
+                    <cbml:caption>The next few pages have my assistants blathering on about 
+                        some new way to buy hats. If you're like me, you'll want to skip directly to page 
+                        six, where I jump out of a building and sock it to some hippies. Why? I don't know. 
+                        And I <emph rendition="b i">never will</emph>. That's a <emph rendition="b i">Mann Co. Comics promise.</emph></cbml:caption>
+                </cbml:panel>
+            </div>
+            <div type="page" n="3">
+                <note type="pageDesc"> </note>
+                <cbml:panel characters="Saxton_Hale Eagle" n="1">
+                    <cbml:caption>Luckily I spot an dendangered eagle as I fall towards the Earth!</cbml:caption>
+                    <cbml:balloon type="speech" who="Saxton_Hale">Aha!</cbml:balloon>
+                </cbml:panel>
+                <cbml:panel characters="Saxton_Hale Eagle" n="2">
+                    <cbml:balloon type="speech" who="Saxton_Hale">I can use this noble creature to glide safely to the ground!</cbml:balloon>
+                    <cbml:balloon type="speech" who="Eagle">Awk</cbml:balloon>
+                    <cbml:caption>This turns out not to be the case! Instead, my weight causes the eagle to plummet also.</cbml:caption>
+                </cbml:panel>
+                <cbml:panel characters="Saxton_Hale" n="3">
+                    <cbml:caption><emph rendition="red">Smash</emph></cbml:caption>
+                    <cbml:caption>...Directly through the skylight of my office at <emph rendition="b i">Mann Co. Headquarters!</emph></cbml:caption>
+                </cbml:panel>
+                <cbml:panel characters="Saxton_Hale Eagle Bidwell Reddy" n="4">
+                    <cbml:balloon type="speech" who="Saxton_Hale">Mister Bidwell! Mister Reddy! <emph rendition="b i">Marvellous</emph> news!</cbml:balloon>
+                    <cbml:balloon type="speech" who="Eagle">Awk</cbml:balloon>
+                    <cbml:balloon type="speech" who="Saxton_Hale" xml:id="p3-b1" next="#p3-b2">Do you remember my old hunting teacher, Charles Darling?</cbml:balloon>
+                    <cbml:balloon type="speech" who="Saxton_Hale" xml:id="p3-b2">He's my <ab rendition="b i">nemesis</ab> now!</cbml:balloon>
+                    <cbml:balloon type="speech" who="Reddy">I'll add him to the list, sir</cbml:balloon>
+                </cbml:panel>
+                <cbml:panel characters="Saxton_Hale Eagle Bidwell" n="5">
+                    <cbml:balloon type="speech" who="Saxton_Hale">Oh, I am going to beat the <emph rendition="b i">hell</emph> out of him.</cbml:balloon>
+                    <cbml:balloon type="speech" who="Bidwell" xml:id="p3-b4" next="#p3-b5">Sir?</cbml:balloon>
+                    <cbml:balloon type="speech" who="Bidwell" xml:id="p3-b5">We have a bit of an emergency.</cbml:balloon>
+                </cbml:panel>
+            </div>
+            <div type="page" n="4">
+                <note type="pageDesc"> </note>
+                <cbml:panel characters="Saxton_Hale Eagle" n="1">
+                    <cbml:balloon type="speech" who="Saxton_Hale" xml:id="p4-b1" next="#p4-b2">Damn it Bidwell, what are you scowling about?</cbml:balloon>
+                    <cbml:balloon type="speech" who="Saxton_Hale" xml:id="p4-b2">Here. Have an eagle.</cbml:balloon>
+                    <cbml:balloon type="speech" who="Eagle">Brawk!</cbml:balloon>
+                </cbml:panel>
+                <cbml:panel characters="Saxton_Hale Eagle Bidwell Reddy" n="2">
+                    <cbml:balloon type="speech" who="Saxton_Hale">They're endangered. If anyone asks where you got it, I would just run.</cbml:balloon>
+                    <cbml:balloon type="speech" who="Bidwell">Sir, it's about our customers.</cbml:balloon>  
+                </cbml:panel>
+                <cbml:panel characters="Saxton_Hale" n="3">
+                    <cbml:balloon type="speech" who="Saxton_Hale">What? What are those weeping crybabies snivelling about now?</cbml:balloon>
+                </cbml:panel>
+                <cbml:panel characters="Saxton_Hale Eagle Bidwell Reddy" n="4">
+                    <cbml:balloon type="speech" who="Bidwell">Our customers are demanding <emph rendition="b i">more</emph>, sir.</cbml:balloon>
+                    <cbml:balloon type="speech" who="Saxton_Hale">More what? Guns? Clothes? Hats? Scars?</cbml:balloon>
+                    <cbml:balloon type="speech" who="Reddy">More <emph rendition="b i">everything</emph>, sir.</cbml:balloon>
+                </cbml:panel>
+                <cbml:panel characters="Saxton_Hale" n="5">
+                    <cbml:balloon type="speech" who="Saxton_Hale">Horseradish! They'll take our current inventory and like it! Cheaply made, unsafe products that <emph rendition="b i">catch on fire!</emph></cbml:balloon>
+                </cbml:panel>
+                <cbml:panel characters="Bidwell Reddy" n="6">
+                    <cbml:balloon type="speech" who="Reddy">Keep in mind, sir, that in the absense of new Mann Co. products, our customers are designing their own. </cbml:balloon>
+                </cbml:panel>
+                <cbml:panel characters="Saxton_Hale" n="7">
+                    <cbml:balloon type="speech" who="Saxton_Hale">Not the equal of Mann Co. brand, I'll bet.</cbml:balloon>
+                    <cbml:balloon type="speech" who="Reddy">No, sir, they're <emph rendition="b i">better</emph>.</cbml:balloon>
+                    <cbml:balloon type="speech" who="Saxton_Hale">Ohhhhh, they are <emph rendition="b i">dead men</emph>.</cbml:balloon>
+                </cbml:panel>
+            </div>
+            <div type="page" n="5">
+                <note type="pageDesc"> </note>
+                <cbml:panel characters="Saxton_Hale Bidwell Reddy" n="1">
+                    <cbml:balloon type="speech" who="Bidwell">The customer <emph rendition="b i">is</emph> always right, sir.</cbml:balloon>
+                    <cbml:balloon type="speech" who="Saxton_Hale">The customer is a <emph rendition="b i">dead man</emph>, Bidwell.</cbml:balloon>
+                    <cbml:balloon type="speech" who="Bidwell" xml:id="p5-b1" next="#p2-b">I <emph rendition="b i">did</emph> have a thought.</cbml:balloon>
+                    <cbml:balloon type="speech" who="Bidwell" xml:id="p5-b2">If they're going to build items anyway... why don't we offer to sell them through Mann Co.?</cbml:balloon>
+                </cbml:panel>
+                <cbml:panel characters="Saxton_Hale Bidwell" n="2">
+                    <cbml:balloon type="speech" who="Saxton_Hale">Oo! I like it.</cbml:balloon>
+                    <cbml:balloon type="speech" who="Bidwell">We could even give them a cut of the profits.</cbml:balloon>
+                    <cbml:balloon type="speech" who="Saxton_Hale">Ha ha ha! What? Wait! I just realized I stopped caring about this conversation five minutes ago. Take care of it Bidwell, I--</cbml:balloon>
+                </cbml:panel>
+                <cbml:panel characters="Saxton_Hale" n="3">
+                    <cbml:balloon type="speech" who="Saxton_Hale"><emph rendition="b i">Sniff sniff</emph></cbml:balloon>
+                </cbml:panel>
+                <cbml:panel characters="Saxton_Hale" n="4">
+                    <cbml:balloon type="speech" who="Saxton_Hale">Patchouli oil... entitlement... poster board glue... smooth hands...</cbml:balloon>
+                    <cbml:caption><emph rendition="yellow">Sniff sniff sniff</emph></cbml:caption>
+                </cbml:panel>
+                <cbml:panel characters="Saxton_Hale" n="5">
+                    <cbml:balloon type="speech" who="Saxton_Hale"><emph rendition="b i yellow" >Hippies!</emph></cbml:balloon>
+                </cbml:panel>
+            </div>
+            <div type="page" n="6">
+                <note type="pageDesc"> </note>
+                <cbml:panel characters="Saxton_Hale Hippies" n="1">
+                    <cbml:balloon type="speech" who="Saxton_Hale">Ha ha ha ha ha</cbml:balloon>
+                    <cbml:caption>Dear reader: You made the <emph rendition="b i">right choice</emph> skipping ahead!</cbml:caption>
+                    <cbml:caption>Now, this fight goes on for another six pages, and let me tell you, I come off looking pretty damn good in it.</cbml:caption>
+                    <cbml:caption><emph rendition="yellow">Spksh!</emph></cbml:caption>
+                    <cbml:caption>Especially on the fifth page. Oh, I really give it to them on that page.</cbml:caption>
+                    <cbml:caption>After that there's several boring pages involving the police. You can skip those.</cbml:caption>
+                    <cbml:caption>I'd skip the whole rest of the issue, actually. I'm looking through it now and most of it involves litigation.</cbml:caption>
+                </cbml:panel>
+                <cbml:panel characters="Saxton_Hale Hippies" n="2">
+                    <cbml:caption>Oh! But in next month's issue I punch a tiger! Buy that issue. I'm leafing through it now and it's easily twice as good as the comic you just bought. I don't want to spoil page 18 for you, but I suplex a business rival through a table.</cbml:caption>
+                    <cbml:caption>This fight continues for six pages!</cbml:caption>
+                </cbml:panel>
+            </div>
+        </body>
+    </text>
+</TEI>
