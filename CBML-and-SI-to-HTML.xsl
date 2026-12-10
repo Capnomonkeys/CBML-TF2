@@ -121,13 +121,15 @@
                            <link rel="icon" type="image/png" href="../../materials/tflogoblue.png"/>
                        </head>
                        <body>
-                           <h2><xsl:value-of select="$character"/></h2>
+                           <h1 style="characterPage"><xsl:value-of select="$character"/></h1>
+                           <section style="characterMain">
+                           <section class="desc">
                            <img src="../../materials/characterpics/{$character}.png" alt="Character headshot"
-                           width="256" height="256"/>
-                           <img src="../../svg/2009-05-20_The-Insult.svg"/>
-                           <p class="desc">
-                               <xsl:apply-templates select="desc"/>
-                           </p>
+                           width="256" height="256" style="characterPic"/>
+                               <xsl:apply-templates select="list | desc"/>
+                           </section>
+                               <img src="../../svg/characters/{$character}.svg" style="characterGraph"/>
+                           </section>
                        </body>
                    </html>
                    
@@ -311,6 +313,27 @@
         <p style="white-space: pre-line">
             <xsl:apply-templates/>
         </p>
+    </xsl:template>
+    
+    <xsl:template match="list[parent::item]">
+        <ul class="si-list">
+            <xsl:apply-templates/>
+        </ul>
+    </xsl:template>
+    
+    <xsl:template match="list">
+        <ul>
+            <xsl:apply-templates/>
+        </ul>
+    </xsl:template>
+    
+    <xsl:template match="item">
+        <li>
+            <xsl:if test="@style">
+                <xsl:attribute name="class" select="concat('si-', @style)"/>
+            </xsl:if>
+            <xsl:apply-templates/>
+        </li>
     </xsl:template>
 
 </xsl:stylesheet>

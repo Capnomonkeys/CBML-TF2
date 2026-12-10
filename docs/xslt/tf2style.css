@@ -29,6 +29,48 @@ section[class="page"]{
     width:auto;
     border: 10px solid black;
 }*/
+
+section[style="characterMain"]{
+    display:flex;
+    align-items: center;
+    gap: 50px;  
+    padding-top: 20px;
+    /*background: pink;*/
+}
+
+section[class="desc"]{
+    background:white;
+    width: 30%;
+    text-align: center;
+    margin: auto;
+    padding-top: 20px;
+}
+img[style="characterPic"]{
+    margin: auto;
+}
+
+img[style="characterGraph"]{
+    margin: auto;
+    height: 600px;
+    width: auto;
+}
+
+ul[class="si-list"]{
+    list-style-type: none;
+}
+
+li[class="si-name"]{
+    font-size: 20px;
+}
+
+li[class="si-location"]{
+    font-size: 20px;
+}
+
+li[class="si-role"]{
+    font-size: 20px;
+}
+
 iframe{
     transform: scale(5);
     transform-origin: 0 0;

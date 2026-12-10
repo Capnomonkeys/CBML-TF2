@@ -5,6 +5,7 @@
     xpath-default-namespace="http://www.tei-c.org/ns/1.0"
     xmlns:cbml="http://www.cbml.org/ns/1.0"
     xmlns="http://www.w3.org/2000/svg"
+    xmlns:svg="http://www.w3.org/2000/svg"
     exclude-result-prefixes="xs math"
     version="3.0">
     <!-- ebb: This XSLT is designed to output SVG from information in an XML file.
@@ -71,10 +72,126 @@
         </xsl:result-document>
         </xsl:for-each>
         
-        
-        
+        <xsl:call-template name="character-charts"/>
+    </xsl:template>
+    
+    <xsl:template name="character-charts">
         <xsl:for-each select="$site-index//list[@sortKey='recurring-characters']/item">
+            <xsl:variable name="charName" select="string(name[1])"/>
+            <xsl:variable name="charId"   select="string(@xml:id)"/>
             
+            <!-- (comic, count) records, sorted chronologically by filename -->
+            <xsl:variable name="barData" as="element()*">
+                <xsl:for-each select="$cbml-collection">
+                    <xsl:sort select="base-uri()"/>
+                    <xsl:variable name="count" as="xs:integer"
+                        select="count(
+                        //cbml:panel[
+                        contains(
+                        concat(' ', lower-case(normalize-space(@characters)), ' '),
+                        concat(' ', lower-case($charName), ' ')
+                        )
+                        ]
+                        )"/>
+                    <bar>
+                        <title><xsl:value-of select="string(//titleStmt/title[1])"/></title>
+                        <file><xsl:value-of select="
+                                base-uri() ! tokenize(., '/')[last()] ! substring-before(., '.xml')
+                                "/></file>
+                        <count><xsl:value-of select="$count"/></count>
+                    </bar>
+                </xsl:for-each>
+            </xsl:variable>
+            
+            <xsl:result-document href="docs/svg/characters/{$charName}.svg">
+                <xsl:call-template name="render-bar-chart">
+                    <xsl:with-param name="title"    select="concat($charName, ' — Panel Appearances')"/>
+                    <xsl:with-param name="barData"  as="element()*" select="$barData"/>
+                </xsl:call-template>
+            </xsl:result-document>
         </xsl:for-each>
+    </xsl:template>
+    
+    <xsl:template name="render-bar-chart">
+        <xsl:param name="title"   as="xs:string"/>
+        <xsl:param name="barData" as="element()*"/>
+        
+        <xsl:variable name="W"       as="xs:integer" select="700"/>
+        <xsl:variable name="H"       as="xs:integer" select="400"/>
+        <xsl:variable name="chartX"  as="xs:integer" select="80"/>
+        <xsl:variable name="chartY"  as="xs:integer" select="50"/>
+        <xsl:variable name="chartW"  as="xs:integer" select="600"/>
+        <xsl:variable name="chartH"  as="xs:integer" select="250"/>
+        
+        <xsl:variable name="maxVal"  as="xs:integer"
+            select="max((1, $barData/svg:count/xs:integer(.)))"/>
+        <xsl:variable name="numBars" as="xs:integer"
+            select="max((1, count($barData)))"/>
+        <xsl:variable name="slotW"   as="xs:decimal" select="$chartW div $numBars"/>
+        <xsl:variable name="barW"    as="xs:decimal" select="$slotW * 0.7"/>
+        
+        <svg xmlns="http://www.w3.org/2000/svg"
+            width="{$W}" height="{$H}" viewBox="0 0 {$W} {$H}">
+            <style>
+                .bar   { fill: #4682B4; }
+                .bar:hover { fill: #B22222; }
+                .axis  { stroke: #333; stroke-width: 1; }
+                .grid  { stroke: #ccc; stroke-width: 0.5; stroke-dasharray: 2,2; }
+                .label { font-family: sans-serif; font-size: 11px; fill: #333; }
+                .title { font-family: sans-serif; font-size: 16px; font-weight: bold; fill: #000; }
+                .value { font-family: sans-serif; font-size: 10px; fill: #000; text-anchor: middle; }
+            </style>
+            
+            <rect width="{$W}" height="{$H}" fill="white"/>
+            <text x="{$W div 2}" y="25" class="title" text-anchor="middle">
+                <xsl:value-of select="$title"/>
+            </text>
+            
+            <!-- horizontal grid + y-axis labels -->
+            <xsl:for-each select="0 to 5">
+                <xsl:variable name="frac" as="xs:decimal" select=". div 5"/>
+                <xsl:variable name="yPos" as="xs:decimal"
+                    select="$chartY + $chartH - $frac * $chartH"/>
+                <line x1="{$chartX}" y1="{$yPos}"
+                    x2="{$chartX + $chartW}" y2="{$yPos}" class="grid"/>
+                <text x="{$chartX - 5}" y="{$yPos + 4}"
+                    class="label" text-anchor="end">
+                    <xsl:value-of select="format-number($frac * $maxVal, '0')"/>
+                </text>
+            </xsl:for-each>
+            
+            <!-- axes -->
+            <line x1="{$chartX}" y1="{$chartY + $chartH}"
+                x2="{$chartX + $chartW}" y2="{$chartY + $chartH}" class="axis"/>
+            <line x1="{$chartX}" y1="{$chartY}"
+                x2="{$chartX}" y2="{$chartY + $chartH}" class="axis"/>
+            
+            <!-- bars -->
+            <xsl:for-each select="$barData">
+                <xsl:variable name="i"     as="xs:integer" select="position()"/>
+                <xsl:variable name="count" as="xs:integer" select="xs:integer(svg:count)"/>
+                <xsl:variable name="barH"  as="xs:decimal"
+                    select="($count div $maxVal) * $chartH"/>
+                <xsl:variable name="barX"  as="xs:decimal"
+                    select="$chartX + ($i - 1) * $slotW + ($slotW - $barW) div 2"/>
+                <xsl:variable name="barY"  as="xs:decimal"
+                    select="$chartY + $chartH - $barH"/>
+                <xsl:variable name="cx"    as="xs:decimal" select="$barX + $barW div 2"/>
+                
+                <rect x="{$barX}" y="{$barY}" width="{$barW}" height="{$barH}" class="bar">
+                    <title><xsl:value-of select="svg:title"/></title>
+                </rect>
+                
+                <text x="{$cx}" y="{$barY - 4}" class="value">
+                    <xsl:value-of select="$count"/>
+                </text>
+                
+                <text x="{$cx}" y="{$chartY + $chartH + 15}"
+                    class="label" text-anchor="end"
+                    transform="rotate(-45 {$cx} {$chartY + $chartH + 15})">
+                    <xsl:value-of select="substring(svg:title, 1, 25)"/>
+                </text>
+            </xsl:for-each>
+        </svg>
     </xsl:template>
 </xsl:stylesheet>
