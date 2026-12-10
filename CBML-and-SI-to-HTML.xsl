@@ -98,10 +98,15 @@
                     <html>
                         <head><title><xsl:apply-templates 
                                     select="descendant::titleStmt/title" mode="titleLine"/></title>
+                            <link rel="stylesheet" type="text/css" href="../style.css"/> 
                             <link rel="stylesheet" type="text/css" href="tf2style.css"/> 
                             <link rel="icon" type="image/png" href="../materials/tflogoblue.png"/>
                         </head>
                         <body>
+                            <img src="../materials/TF2-logo.png" />
+                            <nav class = "center">
+                                <a href="../index.html">Home</a> | <a href="toc.html">CBML Visualized</a> | <a href="../characters.html">Characters / Stats</a> 
+                            </nav>
                             <div id="sideNav">
                                 <h3>Featured characters in this issue</h3>
                                 <ol>
@@ -111,10 +116,7 @@
                                           <li><a href="characters/{current()}.html">
                                               <xsl:value-of select="current()"/></a> </li>
                                       </xsl:if>
-                                         
-        
                                     </xsl:for-each>
-      
                                 </ol>
                                 <h3>All issues</h3>
                                 <ol>     
