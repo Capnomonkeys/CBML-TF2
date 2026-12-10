@@ -130,7 +130,7 @@
         <xsl:variable name="chartH"  as="xs:integer" select="250"/>
         
         <xsl:variable name="maxVal"  as="xs:integer"
-            select="max((1, $barData/svg:count/xs:integer(.)))"/>
+            select="max((1, $barData/count/xs:integer(.)))"/>
         <xsl:variable name="numBars" as="xs:integer"
             select="max((1, count($barData)))"/>
         <xsl:variable name="slotW"   as="xs:decimal" select="$chartW div $numBars"/>

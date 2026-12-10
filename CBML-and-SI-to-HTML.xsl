@@ -54,7 +54,7 @@
        
        ****************************************************************************
        -->
-       <xsl:result-document href="docs/xslt/toc.html">
+       <xsl:result-document href="docs/xslt-out/toc.html">
        <html>
            <head>
                <title>Table of Contents for the Team Fortress Reading View</title>
@@ -62,6 +62,10 @@
                <link rel="icon" type="image/png" href="../materials/tflogoblue.png"/>
            </head>
            <body>
+               <img src="materials/TF2-logo.png" />
+               <nav class = "center">
+                   <a href="../index.html">Home</a> | <a href="toc.html">CBML Visualized</a> | <a href="../characters.html">Characters / Stats</a> 
+               </nav>
                <h1>Table of Contents</h1>
                    
                  <ol>     
@@ -90,7 +94,7 @@
                 <!--<xsl:sort select="base-uri()! tokenize(.,'/')[last()]"/>-->
                 <xsl:variable name="filename" select="current() ! base-uri() ! tokenize(., '/')[last()] ! 
                     substring-before(., '.xml')"/>
-                <xsl:result-document href="docs/xslt/{$filename}.html">
+                <xsl:result-document href="docs/xslt-out/{$filename}.html">
                     <html>
                         <head><title><xsl:apply-templates 
                                     select="descendant::titleStmt/title" mode="titleLine"/></title>
@@ -98,6 +102,33 @@
                             <link rel="icon" type="image/png" href="../materials/tflogoblue.png"/>
                         </head>
                         <body>
+                            <div id="sideNav">
+                                <h3>Featured characters in this issue</h3>
+                                <ol>
+                                    <xsl:for-each select="current()//cbml:panel/@characters ! 
+                                        tokenize(., '\s+') => distinct-values()">
+                                      <xsl:if test="$site-index//item[name=current()]"> 
+                                          <li><a href="characters/{current()}.html">
+                                              <xsl:value-of select="current()"/></a> </li>
+                                      </xsl:if>
+                                         
+        
+                                    </xsl:for-each>
+      
+                                </ol>
+                                <h3>All issues</h3>
+                                <ol>     
+                                    <xsl:apply-templates select="$cbml-collection//titleStmt/title" mode="tocPage">
+                                        <xsl:sort select="base-uri()! tokenize(.,'/')[last()]"/>
+                                    </xsl:apply-templates>
+                                    <!-- Look for our matching modal template rule for titleStmt/title
+                         We'll process these to construct direct links to each file in our
+                         reading view. 
+                     -->  
+                                </ol>
+                                
+ 
+                            </div>
                             <div id="reading-view">  
                                 <xsl:apply-templates select="descendant::titleStmt/title"/>
                                 <xsl:apply-templates select="descendant::div"/>
@@ -113,7 +144,7 @@
        
        <xsl:for-each select="$site-index//list[@sortKey='recurring-characters']/item">
                <xsl:variable name="character" select="name"/>
-               <xsl:result-document href="docs/xslt/characters/{$character}.html">
+               <xsl:result-document href="docs/xslt-out/characters/{$character}.html">
                    <html>
                        <head>
                            <title><xsl:value-of select="$character"/></title>
