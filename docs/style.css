@@ -26,7 +26,9 @@ body {
     color: White; 
 }
 h1{
-    font-family:"Copperplate"; 
+    font-family:"Copperplate";
+    color: White;
+    margin:10px;
 }
 h3{
     font-family: "Courier New", monospaced; 
@@ -45,8 +47,9 @@ img{
 }
 
 h3{
-    text-align:center;
+    text-align:left;
     color:chocolate;
+    margin:10px;
     
 }
 .inline{
@@ -58,6 +61,25 @@ h3{
     display: inline-block;
     height:700px;
     width:1300px;
+    margin:50px;
+    justify-content: center;
+}
+
+.character{
+    background-color:#333333;
+    border: 2px solid black;
+    display: inline-block;
+    height:500px;
+    width:1100px;
+    margin:20px;
+    justify-content: center;
+}
+.portraits{
+    background-color:#333333;
+    border: 2px solid black;
+    display: inline-block;
+    height:500px;
+    width:100px;
     margin:50px;
     justify-content: center;
 }
