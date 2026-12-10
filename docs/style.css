@@ -1,36 +1,63 @@
 
-head{
- 
+nav{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #333333;
+    display: flex;
+    border: 2px solid black;
+    font-family:Copperplate;
+    font-size:20px;
+    
 }
-
+nav a{
+    display: block;
+    color: white;
+    padding: 50px 35px;
+    text-decoration: none;
+}
+nav a:hover{
+     background-color: #111111;
+}
 body {
 
-    background: DimGrey;
+    background-image: url(file:///Users/kaarivera/Documents/DIGIT_110/GITHUB/CBML-TF2/docs/materials/splash-art/splash-art-1.jpg);
     font-family: "Handjet", Comic-sans, Arial, Helvetica, sans-serif;
     color: White; 
 }
-
+h1{
+    font-family:"Copperplate"; 
+}
+h3{
+    font-family: "Courier New", monospaced; 
+}
 img{
     width: 100%;
     max-width: 600px;
-    display: block;
+    display: inline;
     margin: auto;
-    width: 50%;
+    width: 30%;
 }
 
 .center{
     text-align:center;
     color:Black;
 }
-nav{
-    background:chocolate;
-}
+
 h3{
     text-align:center;
     color:chocolate;
     
 }
-/**/
 .inline{
     display: inline-block;
+}
+.box{
+    background-color:#333333;
+    border: 2px solid black;
+    display: inline-block;
+    height:700px;
+    width:1300px;
+    margin:50px;
+    justify-content: center;
 }
