@@ -5,7 +5,6 @@
     xpath-default-namespace="http://www.tei-c.org/ns/1.0"
     xmlns:cbml="http://www.cbml.org/ns/1.0"
     xmlns="http://www.w3.org/2000/svg"
-    xmlns:svg="http://www.w3.org/2000/svg"
     exclude-result-prefixes="xs math"
     version="3.0">
     <!-- ebb: This XSLT is designed to output SVG from information in an XML file.
@@ -112,6 +111,13 @@
         </xsl:for-each>
     </xsl:template>
     
+    <!-- ebb: This is a named template, and it works kind of like a function, accepting data parameters, in this case the 
+    <bar>
+       <title>....</title>
+       <file>... with filename substring before the file extension ...</file>
+       <count>number of times character appears in this comic</count>
+    </bar>
+    -->
     <xsl:template name="render-bar-chart">
         <xsl:param name="title"   as="xs:string"/>
         <xsl:param name="barData" as="element()*"/>
