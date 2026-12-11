@@ -67,7 +67,7 @@
            <body>
                <img src="../materials/TF2-logo.png" style="mainLogo"/>
                <nav class = "center">
-                   <a href="../index.html">Home</a> | <a href="toc.html">CBML Visualized</a> | <a href="../characters.html">Characters / Stats</a> 
+                   <a href="../index.html">Home</a> | <a href="toc.html">CBML Visualized</a> | <a href="../characters.html">Characters / Stats</a> | <a href="../code.html">Code Examples</a>
                </nav>
                <h1>Table of Contents</h1>
                    
@@ -109,7 +109,7 @@
                         <body>
                             <img src="../materials/TF2-logo.png" style="mainLogo"/>
                             <nav class = "center">
-                                <a href="../index.html">Home</a> | <a href="toc.html">CBML Visualized</a> | <a href="../characters.html">Characters / Stats</a> 
+                                <a href="../index.html">Home</a> | <a href="toc.html">CBML Visualized</a> | <a href="../characters.html">Characters / Stats</a> | <a href="../code.html">Code Examples</a>
                             </nav>
                             <div id="bodyContainer">
                                 <div id="sideNav">
@@ -170,7 +170,7 @@
                        <body>
                            <img src="../../materials/TF2-logo.png" style="mainLogo"/>
                            <nav class = "center">
-                               <a href="../../index.html">Home</a> | <a href="../toc.html">CBML Visualized</a> | <a href="../../characters.html">Characters / Stats</a> 
+                               <a href="../../index.html">Home</a> | <a href="../toc.html">CBML Visualized</a> | <a href="../../characters.html">Characters / Stats</a> | <a href="../../code.html">Code Examples</a>
                            </nav>
                            <h1 style="characterPage"><xsl:value-of select="$character"/></h1>
                            <section style="characterMain">
