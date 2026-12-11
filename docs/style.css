@@ -17,6 +17,14 @@ img[style="mainLogo"]{
     width: 50%;
 }
 
+img[style="normal"]{
+    width: 100%;
+    max-width: 600px;
+    display: block;
+    margin: auto;
+    width: 50%;
+}
+
 div[class="svgDisplay"]{
     max-width: 2000px;
 }
