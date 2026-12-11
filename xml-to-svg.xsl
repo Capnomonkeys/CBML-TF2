@@ -32,7 +32,8 @@
             <xsl:variable name="filename" select="current() ! base-uri() ! tokenize(., '/')[last()] ! 
             substring-before(., '.xml')"/>
         <xsl:result-document href="docs/svg/{$filename}.svg">
-            <svg width="100%">
+            
+            <svg width="100%" viewBox="0 0 2000 {count(//div[@type='page'])*$y-spacer+70}">
             <desc> SVG created from <xsl:apply-templates select="//title"/></desc>
             
             <g transform="translate(20 50)"> 

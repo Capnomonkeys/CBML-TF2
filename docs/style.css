@@ -17,6 +17,10 @@ img[style="mainLogo"]{
     width: 50%;
 }
 
+div[class="svgDisplay"]{
+    max-width: 2000px;
+}
+
 div[class="buttonContainer"]{
     max-width:100px;
     height:100px;
