@@ -163,10 +163,15 @@
                    <html>
                        <head>
                            <title><xsl:value-of select="$character"/></title>
+                           <link rel="stylesheet" type="text/css" href="../../style.css"/> 
                            <link rel="stylesheet" type="text/css" href="../tf2style.css"/>
                            <link rel="icon" type="image/png" href="../../materials/tflogoblue.png"/>
                        </head>
                        <body>
+                           <img src="../../materials/TF2-logo.png" style="mainLogo"/>
+                           <nav class = "center">
+                               <a href="../../index.html">Home</a> | <a href="../toc.html">CBML Visualized</a> | <a href="../../characters.html">Characters / Stats</a> 
+                           </nav>
                            <h1 style="characterPage"><xsl:value-of select="$character"/></h1>
                            <section style="characterMain">
                            <section class="desc">

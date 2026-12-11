@@ -45,6 +45,21 @@ div[class="buttonFlexbox"]{
     padding-bottom: 50px;
 }
 
+div[class="divAlign"]{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+div[class="indexText"]{
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+div[class="additionalInfo"]{
+    padding-top: 50px;
+}
+
 img[style="buttonPic"]{
     width: 64px;
     max-width: 64px;
