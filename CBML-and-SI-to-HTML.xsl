@@ -60,17 +60,18 @@
        <html>
            <head>
                <title>Table of Contents for the Team Fortress Reading View</title>
+               <link rel="stylesheet" type="text/css" href="../style.css"/> 
                <link rel="stylesheet" type="text/css" href="tf2style.css"/> 
                <link rel="icon" type="image/png" href="../materials/tflogoblue.png"/>
            </head>
            <body>
-               <img src="materials/TF2-logo.png" />
+               <img src="../materials/TF2-logo.png" style="mainLogo"/>
                <nav class = "center">
                    <a href="../index.html">Home</a> | <a href="toc.html">CBML Visualized</a> | <a href="../characters.html">Characters / Stats</a> 
                </nav>
                <h1>Table of Contents</h1>
                    
-                 <ol>     
+                 <ol style="toc">     
                     <xsl:apply-templates select="$cbml-collection//titleStmt/title" mode="tocPage">
                         <xsl:sort select="base-uri()! tokenize(.,'/')[last()]"/>
                     </xsl:apply-templates>
@@ -106,11 +107,12 @@
                             <link rel="icon" type="image/png" href="../materials/tflogoblue.png"/>
                         </head>
                         <body>
-                            <img src="../materials/TF2-logo.png" />
+                            <img src="../materials/TF2-logo.png" style="mainLogo"/>
                             <nav class = "center">
                                 <a href="../index.html">Home</a> | <a href="toc.html">CBML Visualized</a> | <a href="../characters.html">Characters / Stats</a> 
                             </nav>
-                            <div id="sideNav">
+                            <div id="bodyContainer">
+                                <div id="sideNav">
                                 <h3>Featured characters in this issue</h3>
                                 <ol>
                                     <xsl:for-each select="current()//cbml:panel/@characters ! 
@@ -118,7 +120,7 @@
                                       <xsl:if test="$site-index//item[name=current()]"> 
                                           <xsl:variable name="firstApp" select="$currentFile//cbml:panel[contains(@characters, current())][1]"/>
                                           
-                                          <li><a href="characters/{current()}.html">
+                                          <li style="sideBarChars"><a href="characters/{current()}.html">
                                               <xsl:value-of select="current()"/></a>: First appearance 
                                           
                                           <!-- ebb: TO OUTPUT: Make use of firstApp, and construct a direct internal link to that id.
@@ -130,8 +132,8 @@
                                     </xsl:for-each>
                                 </ol>
                                 <h3>All issues</h3>
-                                <ol>     
-                                    <xsl:apply-templates select="$cbml-collection//titleStmt/title" mode="tocPage">
+                                <ol style="toc">     
+                                    <xsl:apply-templates select="$cbml-collection//titleStmt/title" mode="tocSidebar">
                                         <xsl:sort select="base-uri()! tokenize(.,'/')[last()]"/>
                                     </xsl:apply-templates>
                                     <!-- Look for our matching modal template rule for titleStmt/title
@@ -143,10 +145,10 @@
  
                             </div>
                             <div id="reading-view">  
-                                <xsl:apply-templates select="descendant::titleStmt/title"/>
+                                <xsl:apply-templates select="descendant::titleStmt/title" mode="comicTitleLine"/>
                                 <xsl:apply-templates select="descendant::div"/>
                             </div>
-                            
+                            </div>
                         </body>
                         
                     </html>
@@ -185,9 +187,13 @@
     <!-- tocPage mode -->
     <xsl:template match="titleStmt/title" mode="tocPage">
         
-        <li><a href="{current() ! base-uri(.) ! tokenize(., '/')[last()] ! 
-                substring-before(., '.xml')}.html">
-                <xsl:apply-templates select="current()"/></a></li>
+        <li><xsl:apply-templates select="current()"/></li>
+        
+    </xsl:template>
+    
+    <xsl:template match="titleStmt/title" mode="tocSidebar">
+        
+        <li><xsl:apply-templates select="current()" mode="sidebar"/></li>
         
     </xsl:template>
     
@@ -197,12 +203,21 @@
        <xsl:apply-templates/>
     </xsl:template>
     
+    <xsl:template match="titleStmt/title" mode="comicTitleLine">
+        <h1><xsl:apply-templates/></h1>
+    </xsl:template>
+    
+    <xsl:template match="titleStmt/title" mode="sidebar">
+        <h2><a href="{current() ! base-uri(.) ! tokenize(., '/')[last()] ! 
+                substring-before(., '.xml')}.html"><xsl:apply-templates/></a></h2>
+    </xsl:template>
     
     <!-- Reading view default -->
     
     
     <xsl:template match="titleStmt/title">
-        <h1><xsl:apply-templates/></h1>
+        <h1 style="tocTitles"><a href="{current() ! base-uri(.) ! tokenize(., '/')[last()] ! 
+                substring-before(., '.xml')}.html"><xsl:apply-templates/></a></h1>
         
     </xsl:template>
     
@@ -349,7 +364,7 @@
     <xsl:template match="floatingText">
         <p class="floatingText" style="{@rend}">
             Floating Text: 
-            <xsl:apply-templates/>
+                <xsl:apply-templates/>
         </p>
     </xsl:template>
     

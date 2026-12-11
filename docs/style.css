@@ -9,13 +9,45 @@ body {
     font-family: "Handjet", Comic-sans, Arial, Helvetica, sans-serif;
     color: White; 
 }
-
-img{
+img[style="mainLogo"]{
     width: 100%;
     max-width: 600px;
     display: block;
     margin: auto;
     width: 50%;
+}
+
+div[class="buttonContainer"]{
+    max-width:100px;
+    height:100px;
+    position: relative;
+}
+
+div[class="buttonFlexbox"]{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 50px;
+}
+
+img[style="buttonPic"]{
+    width: 64px;
+    max-width: 64px;
+    display:block;
+    margin: auto;
+}
+
+button[class="characterButton"]{
+    width: 100px;
+    height:100px;
+}
+
+a[class="button"]{
+    background-color: white;
+    padding-top: 83px;
 }
 
 .center{

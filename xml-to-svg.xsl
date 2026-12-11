@@ -175,7 +175,7 @@
             <!-- bars -->
             <xsl:for-each select="$barData">
                 <xsl:variable name="i"     as="xs:integer" select="position()"/>
-                <xsl:variable name="count" as="xs:integer" select="xs:integer(svg:count)"/>
+                <xsl:variable name="count" as="xs:integer" select="xs:integer(count)"/>
                 <xsl:variable name="barH"  as="xs:decimal"
                     select="($count div $maxVal) * $chartH"/>
                 <xsl:variable name="barX"  as="xs:decimal"
@@ -185,7 +185,7 @@
                 <xsl:variable name="cx"    as="xs:decimal" select="$barX + $barW div 2"/>
                 
                 <rect x="{$barX}" y="{$barY}" width="{$barW}" height="{$barH}" class="bar">
-                    <title><xsl:value-of select="svg:title"/></title>
+                    <title><xsl:value-of select="title"/></title>
                 </rect>
                 
                 <text x="{$cx}" y="{$barY - 4}" class="value">
@@ -195,7 +195,7 @@
                 <text x="{$cx}" y="{$chartY + $chartH + 15}"
                     class="label" text-anchor="end"
                     transform="rotate(-45 {$cx} {$chartY + $chartH + 15})">
-                    <xsl:value-of select="substring(svg:title, 1, 25)"/>
+                    <xsl:value-of select="substring(title, 1, 25)"/>
                 </text>
             </xsl:for-each>
         </svg>

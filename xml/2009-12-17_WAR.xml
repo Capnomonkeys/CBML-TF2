@@ -1134,7 +1134,7 @@
             </cbml:panel>
          </div>
       </body>
-      <back>
+      <!--<back>
          <div type="characters"> 
             <list type="one-offs">
                <item xml:id = "jerry">
@@ -1147,6 +1147,6 @@
                </item>
             </list>
          </div>
-      </back>
+      </back>-->
    </text>
 </TEI>

@@ -7,12 +7,39 @@ body{
     color: chocolate;
 }
 
+img[style="tf2logo"]{
+    width: 100%;
+    max-width: 600px;
+    display: block;
+    margin: auto;
+    width: 50%;
+}
+
 div[class="panel"]{
     margin: auto;
     text-align: center;
     background: #F8F8FF;
     width: 70%;
     box-shadow: 5px 5px 2px #454545;
+}
+
+div[id="bodyContainer"]{
+    display: grid; 
+    grid-template-columns: 1fr 6fr; 
+    grid-gap: 20px; 
+}
+
+div[id="sideNav"]{
+
+}
+
+div[id="reading-view"]{
+
+}
+
+li[style="sideBarChars"]{
+    text-align: left;
+    list-style-position: inside;
 }
 
 section[class="page"]{
@@ -53,6 +80,16 @@ img[style="characterGraph"]{
     margin: auto;
     height: 600px;
     width: auto;
+}
+
+ol[style="toc"]{
+    list-style-type: none;
+    padding-left: 0px;
+}
+
+h1[style="tocTitles"]{
+    margin-bottom: 20px;
+    
 }
 
 ul[class="si-list"]{
@@ -129,6 +166,16 @@ p[class="floatingText"]{
 
 p[style*="red"]{
     color: red;
+}
+
+p[class="cbml-caption"]{
+    color: black;
+    font-size: 25px;
+}
+
+p[style="defFloatingText"]{
+    color: black;
+    font-size: 25px;
 }
 
 .balloon[speaker="administrator"]{
