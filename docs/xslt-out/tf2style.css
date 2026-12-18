@@ -3,10 +3,18 @@ head{
 }
 
 body{
-    background: DimGrey;
-    color: chocolate;
+    background-image: url(file:///Users/kaarivera/Documents/DIGIT_110/GITHUB/CBML-TF2/docs/materials/splash-art/TF2-splash-art.jpg);
+    font-family: "Handjet", Comic-sans, Arial, Helvetica, sans-serif;
+    color: White; 
 }
-
+hr{
+    border: 0;
+    border-top: 2px solid chocolate;
+    
+}
+.lightbox{
+    background-color:lightgrey
+}
 img[style="tf2logo"]{
     width: 100%;
     max-width: 600px;
@@ -44,6 +52,7 @@ li[style="sideBarChars"]{
 
 p[style="white-space: pre-line"]{
     text-align: left;
+    color:black;
 }
 
 section[class="page"]{
@@ -149,9 +158,10 @@ div[class="balloon thought"]{
 h1{
     text-align: center;
     font-size: 50px;
-    background: white;
+    
     width: 30%;
     margin: auto;
+    color:chocolate;
 }
 
 p[class="pageDesc"]{

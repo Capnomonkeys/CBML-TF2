@@ -41,8 +41,17 @@ hr{
 }
 h3{
     font-family: "Courier New", monospaced; 
-    text-align:center;
     color:chocolate;
+    padding:10px;
+}
+h2{
+    font-family: "Copperplate", monospaced; 
+    color:chocolate;
+    padding:10px;
+    }
+.wh{
+    color:white;
+    margin:20px;
 }
 .indexText{
     font-family:"Copperplate";
@@ -63,15 +72,6 @@ h3{
     color:Black;
 }
 
-h3{
-    text-align:left;
-    color:chocolate;
-    margin:10px;
-    
-}
-.inline{
-    display: inline-block;
-}
 .box{
     background-color:#333333;
     border: 2px solid black;
@@ -100,6 +100,23 @@ h3{
     margin:50px;
     justify-content: center;
 }
+.inline{
+    display:inline;
+}
+
+img{
+    float:right;
+    width:30%;
+    margin:20px;
+    
+}
+.border{
+    border:10px solid chocolate;
+    
+}
+img[style="comic"]{
+    height:20%;
+}
 img[style="mainLogo"]{
     width: 100%;
     max-width: 600px;
@@ -108,13 +125,6 @@ img[style="mainLogo"]{
     width: 50%;
 }
 
-img[style="normal"]{
-    width: 100%;
-    max-width: 600px;
-    display: block;
-    margin: auto;
-    width: 50%;
-}
 
 div[class="svgDisplay"]{
     max-width: 2000px;
@@ -146,7 +156,7 @@ div[class="divAlign"]{
 
 
 div[class="additionalInfo"]{
-    padding-top: 50px;
+    padding: 10px;
 }
 
 img[style="buttonPic"]{
@@ -170,4 +180,5 @@ a[class="button"]{
     text-align:center;
     color:Black;
 }
+
 
