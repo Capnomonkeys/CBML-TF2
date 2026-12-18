@@ -2,12 +2,103 @@
 head{
  
 }
-
+nav{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #333333;
+    display: flex;
+    border: 2px solid black;
+    font-family:Copperplate;
+    font-size:20px;
+    
+}
+nav a{
+    display: block;
+    color: white;
+    padding: 50px 35px;
+    text-decoration: none;
+}
+nav a:hover{
+     background-color: #111111;
+}
 body {
 
-    background: DimGrey;
+    background-image: url(file:///Users/kaarivera/Documents/DIGIT_110/GITHUB/CBML-TF2/docs/materials/splash-art/TF2-splash-art.jpg);
     font-family: "Handjet", Comic-sans, Arial, Helvetica, sans-serif;
     color: White; 
+}
+
+h1{
+    font-family:"Copperplate";
+    color: White;
+    margin:10px;
+}
+hr{
+    border: 0;
+    border-top: 2px solid chocolate;
+    
+}
+h3{
+    font-family: "Courier New", monospaced; 
+    text-align:center;
+    color:chocolate;
+}
+.indexText{
+    font-family:"Copperplate";
+    color: White;
+    margin:10px;
+}
+.header{
+    height:85px;
+    width: 30px;
+    max-width: 150px;
+    display: inline;
+    margin: auto;
+    padding:10px;
+}
+
+.center{
+    text-align:center;
+    color:Black;
+}
+
+h3{
+    text-align:left;
+    color:chocolate;
+    margin:10px;
+    
+}
+.inline{
+    display: inline-block;
+}
+.box{
+    background-color:#333333;
+    border: 2px solid black;
+    display: inline-block;
+    height:150%;
+    width:95%;
+    margin:50px;
+    justify-content: center;
+}
+
+.character{
+    background-color:#333333;
+    border: 2px solid black;
+    display: inline-block;
+    height:500px;
+    width:1100px;
+    margin:20px;
+    justify-content: center;
+}
+.portraits{
+    background-color:#333333;
+    border: 2px solid black;
+    display: inline-block;
+    height:500px;
+    width:100px;
+    margin:50px;
+    justify-content: center;
 }
 img[style="mainLogo"]{
     width: 100%;
@@ -30,9 +121,11 @@ div[class="svgDisplay"]{
 }
 
 div[class="buttonContainer"]{
-    max-width:100px;
+    max-width:85px;
     height:100px;
     position: relative;
+    padding:10px;
+    display:flex;
 }
 
 div[class="buttonFlexbox"]{
@@ -51,10 +144,6 @@ div[class="divAlign"]{
     align-items: center;
 }
 
-div[class="indexText"]{
-    padding-left: 50px;
-    padding-right: 50px;
-}
 
 div[class="additionalInfo"]{
     padding-top: 50px;
@@ -81,15 +170,4 @@ a[class="button"]{
     text-align:center;
     color:Black;
 }
-nav{
-    background:chocolate;
-}
-h3{
-    text-align:center;
-    color:chocolate;
-    
-}
-/**/
-.inline{
-    display: inline-block;
-}
+
